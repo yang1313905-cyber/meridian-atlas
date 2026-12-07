@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>经络图志｜青玉图鉴</title>
+<style>
+  :root{color-scheme:light;--ground:#e4e9db;--ink:#1e3b32;--muted:#496053;--rule:#aab8a5;--jade:#1b3a34;--light:#f0f0d9;--pearl:#def4d7;--gold:#eed292;--red:#da7664;--serif:"Songti SC","Noto Serif CJK SC",SimSun,serif;--sans:"PingFang SC","Microsoft YaHei",sans-serif}
+  *{box-sizing:border-box}body{margin:0;font:14px/1.5 var(--sans);color:var(--ink)}button,summary{font:inherit;color:inherit;cursor:pointer}summary{list-style:none}summary::-webkit-details-marker{display:none}button:focus-visible,summary:focus-visible,a:focus-visible{outline:2px solid #b4654f;outline-offset:3px}a{color:inherit;text-underline-offset:3px}[hidden]{display:none!important}h1,h2,p,figure{margin:0}
+  .album{max-width:728px;margin:auto;padding:0 20px 12px;background:radial-gradient(ellipse at 99% 0,#faf7e3,transparent 336px),var(--ground)}
+  .topline{min-height:52px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid var(--rule)}.brand{display:flex;align-items:center;gap:8px;font:700 17px var(--serif);letter-spacing:.12em}.brand svg{width:26px}.topline>span:last-child{font-size:11px;color:var(--muted);letter-spacing:.12em}
+  .headlines{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 0 13px}.headlines h1{font:700 clamp(32px,7vw,52px)/1.08 var(--serif);letter-spacing:.09em}.filter{position:relative;flex:0 0 auto}.filter summary{min-height:40px;display:flex;align-items:center;gap:7px;padding:5px 10px;border:1px solid #99ab97;border-radius:5px;font-size:12px}.filter summary>span{font-size:11px;color:var(--muted)}.filter summary svg{width:12px}.filter[open] summary svg{transform:rotate(180deg)}.tray{position:absolute;right:0;top:calc(100% + 6px);z-index:3;display:grid;min-width:155px;padding:5px;background:#f4f3e6;border:1px solid #98ab97;border-radius:6px;box-shadow:0 7px 16px #173c3420}.tray button{text-align:left;min-height:35px;border:0;background:none;border-radius:3px;padding:4px 9px;font-size:12px}.tray button:hover,.tray button[aria-pressed=true]{background:#dbe6d8}
+  .case{display:grid;align-items:center;position:relative;isolation:isolate;overflow:hidden}.knee{grid-template-columns:minmax(160px,1fr) minmax(0,2.35fr);background:radial-gradient(ellipse at 68% 53%,#38584a 0%,#214038 52%,#172e2a 100%);color:var(--light);border:1px solid #1b3d32;border-radius:9px 9px 3px 3px}.knee::before{content:"";z-index:-1;position:absolute;inset:5px;border:1px solid #91a58b52;border-radius:5px 5px 0 0;pointer-events:none}.knee .annotation{padding:17px 0 17px 20px}.annotation{min-width:0}.eyeline{font-size:11px;letter-spacing:.11em}.knee .eyeline{color:#d6debf}.title{font:700 32px/1.13 var(--serif);letter-spacing:.06em;margin:5px 0 9px}.knee .title{color:#f8f0d7}.description,.explanation{font-size:12px;line-height:1.65}.knee .description{color:#e2e9d2}.legend-line{font-size:11px;color:#d3ddc7;margin-top:13px}.measure-toggle{border:1px solid #a9b79a80;border-radius:14px;background:none;display:inline-flex;align-items:center;gap:6px;padding:4px 8px;margin-top:12px;min-height:32px;font-size:11px}.measure-toggle svg{width:15px}.measure-toggle[aria-pressed=true]{color:var(--jade);background:#dce9ce;border-color:#dce9ce}.measure-toggle:focus-visible,.guide:focus-visible{outline-color:var(--gold)}
+  .hand{grid-template-columns:minmax(0,1.75fr) minmax(185px,1fr);border:1px solid #a3b4a2;border-top:0;border-radius:0 0 9px 9px;background:linear-gradient(109deg,#c7d7c7,#dce7d7 53%,#edf0e2)}.hand .annotation{padding:12px 16px 12px 0}.hand .eyeline{color:var(--muted)}.hand .title{font-size:28px;margin-bottom:7px}.explanation{min-height:43px;margin-top:5px;color:#274639}.key{display:grid;grid-template-columns:1fr 1fr;gap:4px;margin-top:7px}.key button{display:flex;align-items:center;gap:6px;min-height:32px;background:#f6f4e9b0;border:1px solid #9cab9b;border-radius:6px;padding:3px 7px;text-align:left;font-size:12px;white-space:nowrap}.key button[data-point=gu]{grid-column:1/-1}.key button[aria-pressed=true]{background:#245047;color:#fbf6e8;border-color:#245047}.key .code{margin-inline-start:auto;font-size:10px}.token{width:13px;aspect-ratio:1;flex:none;display:grid;place-items:center;border-radius:50%;color:#305751;font:700 10px/1 var(--serif);background:#e8eddf;border:1px solid #537264}.token.square{border-radius:2px;color:#593c32;border:1px solid #8d6251;background:#eccabb}.key-legend{display:flex;align-items:center;flex-wrap:wrap;gap:3px 6px;font-size:10px;color:#395348;margin-top:6px}.key-legend .token{width:12px;font-size:9px}.key-legend>span{display:inline-flex;align-items:center;gap:4px;white-space:nowrap}
+  .illustration{min-width:0;padding:6px 7px 6px 0}.hand .illustration{padding:5px 1px 4px 7px}.illustration svg{width:100%;display:block}.braid{fill:none;stroke:#d9ecd1;stroke-width:.65;opacity:.18}.knee .callout{fill:none;stroke:#d5dcb6;stroke-width:.8;stroke-linecap:round;stroke-linejoin:round;opacity:.9}.hand .callout{fill:none;stroke:#3e645a;stroke-width:.9;stroke-linecap:round;stroke-linejoin:round}.illustration text{font:12px var(--sans);font-weight:500;stroke-linejoin:round;paint-order:stroke fill}.knee text{fill:#f3f0d2;stroke:#234138;stroke-width:2.3px}.hand text{fill:#1f443a;stroke:#d9e5d5;stroke-width:2.3px}.illustration .small{font-size:10.7px}.knee .focus-label{fill:#f6c9a3;font-weight:700}.hand .focus-label{fill:#733d34;font-weight:700}.measure-overlay{transition:opacity .25s ease}.hide-measure .measure-overlay{opacity:0;pointer-events:none}.bone-rule{fill:none;stroke:#f5dfaa;stroke-width:.95;stroke-linecap:round}.skin-contour{stroke-width:1.08;stroke-linecap:round;stroke-linejoin:round}.fine{fill:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:.8}.spot{cursor:pointer;outline:none;color:var(--pearl)}.hand .spot{color:#2e6b60}.spot[data-point=st]{color:#f08672}.spot[data-point=gu]{color:#a14438}.spot .target{pointer-events:all;fill:transparent}.spot .pulse,.spot .ring{fill:none;stroke:currentColor;stroke-width:1.1}.spot .pulse{opacity:0;transform-box:fill-box;transform-origin:center}.spot .gem{fill:currentColor;stroke:#f7e6cf;stroke-width:1.1}.spot[aria-pressed=true] .ring,.spot:focus-visible .ring{stroke-width:2.2}.spot:focus-visible .ring{stroke-dasharray:2 2}.spot.lit .pulse{animation:glimmer 700ms ease-out}.spot.lit .gem{animation:pearl 700ms ease-out}
+  .footline{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:9px;padding:9px 0 0}.guide{display:flex;align-items:center;gap:7px;color:#edf4df;background:#26483e;border:1px solid #35594d;border-radius:22px;min-height:39px;padding:5px 10px 5px 5px;font-size:11px}.disc{width:26px;aspect-ratio:1;position:relative;display:grid;place-items:center;border:1px solid #bed2b5;border-radius:50%;background:radial-gradient(circle at 40% 35%,#668c78,#32574b);font:700 12px var(--serif)}.disc::after{content:"";position:absolute;inset:0;border:1px solid #e2f1cc;border-radius:50%;opacity:0}.guide[aria-pressed=true] .disc::after{animation:breath 8s ease-in-out infinite}.phase{text-align:center;color:var(--muted);font-size:11px}.sources{font-size:11px;text-decoration:underline;text-underline-offset:4px;background:none;border:0;min-height:34px;padding:3px 0}.references{padding:7px 0 0 17px;margin:6px 0 0;border-top:1px solid var(--rule);font-size:11px;color:#335346}
+  @keyframes glimmer{from{opacity:1;transform:scale(.55)}to{opacity:0;transform:scale(2.35)}}@keyframes pearl{35%{stroke-width:4}}@keyframes breath{0%,100%{opacity:.1;transform:scale(.94)}50%{opacity:.8;transform:scale(1.38)}}
+  @media(max-width:565px){.album{padding-inline:13px}.headlines{gap:9px}.knee,.hand{grid-template-columns:1fr}.knee .illustration,.hand .illustration{grid-row:1;padding-inline:6px}.knee .annotation,.hand .annotation{padding:0 15px 12px}.title,.hand .title{font-size:25px;margin-block:3px 5px}.legend-line{margin-top:5px}.measure-toggle{margin-top:7px}.explanation{min-height:0}.key{grid-template-columns:1.35fr 1fr 1fr}.key button[data-point=gu]{grid-column:auto}.key .code{display:none}}
+  @media(max-width:345px){.filter summary{padding-inline:5px;gap:4px}.filter summary>span{max-width:55px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.headlines h1{font-size:29px}.key button{padding-inline:3px;gap:3px}}
+  @media(prefers-reduced-motion:reduce){*,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main class="album">
+  <header class="topline">
+    <span class="brand"><svg viewBox="0 0 30 30" aria-hidden="true"><circle cx="15" cy="15" r="12.2" fill="#285448"/><path d="M15 3a12 12 0 0 0 0 24 7 7 0 0 1 0-14 5 5 0 0 0 0-10Z" fill="#6b9b86"/><circle cx="15" cy="15" r="4" fill="#e4e9da"/><circle cx="15" cy="15" r="12.2" fill="none" stroke="#244c40" stroke-width=".6"/></svg>经络图志</span>
+    <span>穴位图谱</span>
+  </header>
+  <div class="headlines">
+    <h1>青玉图鉴</h1>
+    <details class="filter">
+      <summary>经络 <span data-filter-label>全部</span><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" aria-hidden="true"><path d="m2 4 4 4 4-4" stroke-linecap="round"/></svg></summary>
+      <div class="tray" role="group" aria-label="经络筛选">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="leg" aria-pressed="false">足阳明胃经</button>
+        <button type="button" data-filter="thumb" aria-pressed="false">经外奇穴</button>
+      </div>
+    </details>
+  </div>
+  <article class="case knee" data-case="leg" aria-labelledby="knee-title">
+    <div class="annotation">
+      <p class="eyeline">足阳明胃经 · ST36</p>
+      <h2 class="title" id="knee-title">足三里</h2>
+      <p class="description" data-detail="leg" aria-live="polite">从外膝眼往下 3 寸，在犊鼻至解溪连线上的胫骨前肌处。</p>
+      <p class="legend-line">四横指以本人中指中节横纹比量。</p>
+      <button type="button" class="measure-toggle" aria-controls="measure-layer" aria-pressed="true"><svg fill="none" stroke="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13m0-12h8m-8 4h5m-5 3h5m-5 4h8"/></svg>比量线</button>
+    </div>
+    <figure class="illustration">
+      <svg viewBox="0 0 450 292" role="group" aria-labelledby="knee-art-title">
+        <title id="knee-art-title">右膝前外侧立体示意，右侧伸入的四指比量手与足三里骨度标尺</title>
+        <defs>
+          <linearGradient id="leg-skin" x2="1" y2=".36" gradientUnits="objectBoundingBox"><stop stop-color="#366d60"/><stop offset=".18" stop-color="#58978a"/><stop offset=".43" stop-color="#a9c8aa"/><stop offset=".63" stop-color="#e2dfb0"/><stop offset=".8" stop-color="#8cad91"/><stop offset="1" stop-color="#498277"/></linearGradient>
+          <radialGradient id="knee-bone" cx=".68" cy=".35" r=".75"><stop stop-color="#f0e5b7"/><stop offset=".44" stop-color="#cbd4a6"/><stop offset="1" stop-color="#749e88"/></radialGradient>
+          <linearGradient id="tibial-light" x1="0" x2="1" y1="0" y2=".39"><stop stop-color="#457e70"/><stop offset=".46" stop-color="#e6e4b5"/><stop offset=".66" stop-color="#c9d3a6"/><stop offset="1" stop-color="#689e87"/></linearGradient>
+          <linearGradient id="measure-skin" x1=".23" x2=".72" y1=".04" y2="1"><stop stop-color="#e5d7b4"/><stop offset=".34" stop-color="#c7ccaa"/><stop offset=".63" stop-color="#a6bea1"/><stop offset="1" stop-color="#688e7e"/></linearGradient>
+          <linearGradient id="measure-nail" x2=".9" y2="1"><stop stop-color="#f2ddba"/><stop offset="1" stop-color="#a4bda3"/></linearGradient>
+          <pattern id="silk" width="4.4" height="5.9" patternUnits="userSpaceOnUse"><path d="M1 0v6m-1-4h5" stroke="#eef1d3" opacity=".17" stroke-width=".4"/></pattern>
+          <path id="leg-form" d="M137 17c3 20-5 39-16 58-9 15-15 32-13 51 0 16 8 30 17 45 12 21 17 42 21 63 4 17 8 30 16 44h79c-7-25-8-55-7-87 0-23 5-44 9-59 4-14 5-29-2-47-9-23-4-48 4-68z"/>
+          <clipPath id="leg-clip"><use href="#leg-form"/></clipPath>
+        </defs>
+        <path class="braid" d="M18 254c80-17 138-21 190-12 58 10 139 9 224-15m-414 37c85-17 140-20 190-11 64 11 138 10 224-15m-414 36c89-17 141-19 190-12 67 11 153 9 224-15M30 50c63-16 129-21 171-12 49 10 121 14 213-6m-384 8c63-16 129-23 171-14 49 10 121 13 213-7"/>
+        <g clip-path="url(#leg-clip)">
+          <use href="#leg-form" fill="url(#leg-skin)"/>
+          <path d="M127 23c5 30-24 55-20 101 3 36 29 52 35 98 4 24 12 43 18 56h23c-21-40-11-67-28-106-7-16-16-31-15-49 2-32 12-57 3-100Z" fill="#3e7c6f" opacity=".7"/>
+          <path d="M178 93c-2 21-6 32-16 48-10 18-3 43 2 63 8 29 15 45 26 74h27c-14-42-16-78-12-125 2-25 4-47 7-60Z" fill="url(#tibial-light)" opacity=".88"/>
+          <path d="M167 52c11-14 37-19 51-10 12 7 15 15 12 27-2 13-14 17-24 26-7 6-14 6-20 1-11-8-23-13-25-25-1-7 0-13 6-19z" fill="url(#knee-bone)" stroke="#c6dec0" stroke-width=".9"/>
+          <path d="M110 130c7-10 19-17 29-11 7 4 7 12 3 19-5 7-14 8-22 7Z" fill="url(#knee-bone)" opacity=".8"/>
+          <path d="M160 97c0-8 3-14 9-21 4 9 11 13 17 19 2 2 3 5 2 8-12-1-17-1-28-6z" fill="#3e7366" opacity=".8"/>
+          <path d="M183 99c-6 15-12 26-15 40-3 10-5 28-2 40 5 25 19 54 27 86m10-163c-3 17-8 23-13 39-5 21-6 46-3 68 2 22 11 44 18 64m-67-133c-5 19 9 31 15 53 7 23 12 45 21 68m37-163c12-10 21-16 25-28m-104 47c7-3 11-9 14-17m65-54c-16-7-34-1-43 7" class="fine" stroke="#e3ebbd" opacity=".7"/>
+          <path d="M157 77c4-9 4-20 12-27m-11 37c-6 6-8 13-9 22m-7 33c-2 20 14 40 16 66m-29-60c5 10 11 17 14 27m12 24c6 25 12 46 24 68m-22-56c4 23 12 47 23 65m43-176c10 27 1 44-2 71m-12 33c0 10 5 39 11 61m-8-46 10 44" class="fine" stroke="#316d61" opacity=".85"/>
+          <path fill="url(#silk)" d="M107 17h137v262H107z" opacity=".64"/>
+        </g>
+        <path class="skin-contour" fill="none" stroke="#95bba3" d="M137 17c3 20-5 39-16 58-9 15-15 32-13 51 0 16 8 30 17 45 12 21 17 42 21 63 4 17 8 30 16 44m79 0c-7-25-8-55-7-87 0-23 5-44 9-59 4-14 5-29-2-47-9-23-4-48 4-68"/>
+        <!-- The four lengths, joint furrows, nail beds and palm folds are drawn separately. -->
+        <path d="M445 135c-25-1-38-5-61-16-12-5-30-10-56-10l-58 2-35-3c-12-2-34-2-47 1-9 3-11 11-5 16 5 5 16 4 25 4l27 1 21 3-22-1-43 1-27 2c-9 2-13 9-8 14 5 6 13 5 22 5l49-2 28 2-29 1-43 1c-10 0-17 6-15 12 2 6 8 8 16 8l46-1 31 2-25 2-36 3c-9 1-15 7-12 13 3 5 10 6 17 5l42-4c20-2 40 8 65 6 34-3 50-16 73-16 19 1 39 8 60 12z" fill="#122b26" opacity=".42" transform="translate(2 3)"/>
+        <path class="skin-contour" fill="url(#measure-skin)" stroke="#9bbc9f" d="M445 135c-25-1-38-5-61-16-12-5-30-10-56-10l-58 2-35-3c-12-2-30-2-42 1-8 3-11 10-5 15 5 4 13 4 20 4l27 2 21 3-19-1-38 1-25 2c-9 2-13 9-8 14 5 6 13 5 22 5l42-2 25 2-24 1-41 1c-10 0-17 6-15 12 2 6 8 8 16 8l43-1 27 2-24 2-37 2c-9 1-15 7-12 13 3 5 10 6 17 5l42-4c20-2 40 8 65 6 34-3 50-16 73-16 19 1 39 8 60 12" transform="translate(0 -10)"/>
+        <path class="skin-contour" fill="url(#measure-skin)" stroke="#9bbc9f" d="M379 108c-5-12-15-23-28-33-7-6-15-13-24-11-7 1-9 6-5 11 6 7 18 15 19 25 0 5-1 11-3 14"/>
+        <path d="M374 177c-27 5-43 18-70 15-18-2-40-7-60-6 23-4 42-1 57-2 28-2 45-11 70-14 19-2 42 6 67 12l5 7c-27-5-49-12-69-12z" fill="#628a7d" opacity=".68"/>
+        <path d="M190 105q-2-4 5-6 8-2 16 1l-1 11q-11 1-19-2zm-23 30q3-8 11-8 6 0 14 2l-1 10q-13 3-23-1zm6 22q1-6 13-7l10 1-1 11q-17 2-22-5zm25 26q3-6 12-6h9l1 8q-11 4-22-2z" fill="url(#measure-nail)" stroke="#829c85" stroke-width=".86" transform="translate(3 -3)"/>
+        <path class="fine" stroke="#446f65" d="M216 107q2-6 0-11m4 11q2-7 0-11m18 14q3-6 1-10m5 12q3-5 1-10m-47 29q3-6 1-10m4 11q2-5 1-11m19 12q3-5 1-10m5 10q3-6 0-11m-26 32q3-5 1-10m5 9q2-5 1-10m22 10q4-5 1-10m5 9q2-5 1-10m-16 32q2-4 0-9m5 8q2-4 0-9m18 8q3-5 2-8m13-58c17 4 35 5 57 3m-52 17c18 4 45 5 67-2m-61 24c19 3 36 4 55-3m-8 25c15-1 31-5 45-12m-26-72c-1-9-6-18-13-22m16 27q-2-7-7-13m9-2-7 5m11-1-8 6m17 14c8 2 15 6 19 9m-22-5c9 2 15 5 19 8m-5 45q14-3 29 1"/>
+        <path class="fine" stroke="#f0e4bc" d="M188 101c9-4 23-4 32-3m-54 30c7-4 14-5 26-5m-17 27c6-4 12-4 22-4m3 29c7-5 15-4 21-5m30-61c16-1 31 1 43 0m-44 14c16 3 36 3 50 1m-47 20c14 4 40 3 56 0m-44 22c16 5 42 5 61 2m35-48c24 3 42 15 79 17" opacity=".79"/>
+        <!-- Bone landmarks are always visible. The measurement overlay can be lifted. -->
+        <path class="callout" d="M199 58 250 35h41M123 132 98 119H18m159 112 56 20h24m-113-145-31-27H43m8 121h57l46-5"/>
+        <circle cx="199" cy="58" r="2" fill="#f2e4b2"/><circle cx="123" cy="132" r="2" fill="#f2e4b2"/><circle cx="188" cy="227" r="2" fill="#f2e4b2"/>
+        <text x="296" y="39">髌骨</text><text x="18" y="116">腓骨小头</text><text x="274" y="251">胫骨前嵴</text><text x="38" y="71">外膝眼／犊鼻</text>
+        <text x="25" y="213" class="focus-label">足三里</text><text x="26" y="227" class="small">ST36</text>
+        <g class="measure-overlay" id="measure-layer">
+          <path class="bone-rule" stroke-dasharray="2 3.2" d="M154 101c-2 37-3 63 0 91 3 26 10 52 19 77m-19-167H92m62 89H92"/>
+          <path class="bone-rule" d="M92 101v90m-6-90h12m-9 7.5h5m-5 7.5h5m-5 7.5h5m-8 7.5h8m-5 7.5h5m-5 7.5h5m-5 7.5h5m-8 7.5h8m-5 7.5h5m-5 7.5h5m-5 7.5h5m-8 7.5h12m219 8-8 25h59"/>
+          <text x="74" y="104" class="small">0</text><text x="74" y="134" class="small">1</text><text x="74" y="164" class="small">2</text><text x="63" y="189" class="small">3 寸</text><text x="372" y="228" class="small">四横指</text>
+          <path d="M255 99v85" stroke="#f8db9e" opacity=".72" stroke-dasharray="2 3"/>
+        </g>
+        <circle cx="154" cy="101" r="3.3" fill="#2a5347" stroke="#f1e2ac" stroke-width="1.15"/>
+        <g class="spot" data-point="st" role="button" tabindex="0" aria-label="足三里 ST36" aria-pressed="true" transform="translate(154 191)">
+          <circle class="target" r="22"/><circle class="pulse" r="14"/><circle class="ring" r="8"/><circle class="gem" r="4.5"/>
+        </g>
+      </svg>
+    </figure>
+  </article>
+
+  <article class="case hand" data-case="thumb" aria-labelledby="thumb-title">
+    <figure class="illustration">
+      <svg viewBox="0 0 430 284" role="group" aria-labelledby="jade-thumb-title">
+        <title id="jade-thumb-title">拇指背面的两道关节与另一手轻捏的清楚侧影</title>
+        <defs>
+          <linearGradient id="thumb-jade" x1=".05" x2=".74" y1=".22" y2=".79"><stop stop-color="#588a79"/><stop offset=".26" stop-color="#a1bb9e"/><stop offset=".48" stop-color="#e7e1b9"/><stop offset=".69" stop-color="#d0d6ab"/><stop offset="1" stop-color="#6e9b87"/></linearGradient>
+          <linearGradient id="thumb-nail" x2=".9" y2="1"><stop stop-color="#f7e5c6"/><stop offset=".39" stop-color="#eed6b8"/><stop offset="1" stop-color="#a3b199"/></linearGradient>
+          <linearGradient id="holder" x1=".05" x2=".85" y1=".1" y2=".88"><stop stop-color="#dcd5ac"/><stop offset=".48" stop-color="#b6c5a0"/><stop offset="1" stop-color="#678c7f"/></linearGradient>
+          <radialGradient id="thumb-cut" cx=".42" cy=".17" r=".72"><stop stop-color="#e4e2b5"/><stop offset=".49" stop-color="#9db89a"/><stop offset="1" stop-color="#6a9685"/></radialGradient>
+          <path id="subject-thumb" d="M45 239c29-5 65-17 85-34 17-15 28-36 43-56 13-18 32-30 51-45 13-11 23-24 33-39 12-19 24-36 42-37 13-1 27 9 31 21 5 15-2 32-13 47-11 14-18 31-25 46-9 19-24 32-38 45-15 14-19 31-30 45-12 15-20 21-32 30H57z"/>
+          <clipPath id="thumb-crop"><use href="#subject-thumb"/></clipPath>
+          <radialGradient id="mist" cx=".53" cy=".53" r=".49"><stop stop-color="#eff2da"/><stop offset=".75" stop-color="#d4e7d9"/><stop offset="1" stop-color="#c4d6c1" stop-opacity="0"/></radialGradient>
+        </defs>
+        <ellipse cx="218" cy="151" rx="186" ry="123" fill="url(#mist)"/>
+        <path fill="none" stroke="#759786" opacity=".36" stroke-width=".65" d="M34 69c37 5 60-4 91-20 38-18 64-16 98-11m-185 40c36 5 63-7 95-22 37-17 68-14 93-10m100 16c29 13 54 17 89 13m-87-4c27 13 52 17 86 13M13 252c42 5 71-15 110-16 37 0 63 19 108 16m-219 10c55 5 74-15 109-16 37-1 70 19 113 14"/>
+        <!-- Supporting index finger sits behind the dorsal view. -->
+        <path class="skin-contour" fill="url(#thumb-cut)" stroke="#557e6e" d="M426 188c-26-10-46-30-67-49-14-13-31-22-49-21-13 0-25 10-24 20 1 7 8 10 17 11 13 0 22 1 31 8 12 8 16 25 24 34 13 16 43 31 68 38"/>
+        <path class="fine" stroke="#5e8272" d="M307 120c-8 4-10 10-9 17m14-16c-8 4-10 8-10 14m39-8c-4 4-5 10-4 15m9-13q-6 7-5 15m10-9q-5 6-4 14m9-10q-4 6-3 14m34 9q-5 6-6 13m11-9q-5 7-6 14m10-10q-4 6-5 13m11-8q-5 8-6 12"/>
+        <g clip-path="url(#thumb-crop)">
+          <use href="#subject-thumb" fill="url(#thumb-jade)"/>
+          <path d="M44 232c45-6 76-22 96-43 16-17 24-36 46-53 18-13 36-22 49-40 16-20 31-58 60-69-21 18-34 47-40 60-11 20-29 34-47 48-25 20-26 38-42 57-24 29-73 44-122 48z" fill="#5b9281" opacity=".67"/>
+          <path d="M72 263c49-22 81-24 116-60 15-15 29-45 49-60 16-12 30-27 42-46 14-22 20-41 34-56-2 17-13 47-26 70-10 17-15 37-32 55-17 19-32 42-43 64-9 19-23 28-32 36Z" fill="#e7e9bd" opacity=".38"/>
+          <path d="M331 56c2 28-22 52-31 75-7 21-20 35-37 49-17 15-22 30-33 46-11 15-23 26-38 36h-22c29-22 44-41 57-66 10-17 33-38 43-56 13-25 41-60 61-84Z" fill="#5f9887" opacity=".55"/>
+          <path fill="url(#silk)" d="M43 27h294v243H43z" opacity=".83"/>
+        </g>
+        <path class="skin-contour" fill="none" stroke="#557d6c" d="M45 239c29-5 65-17 85-34 17-15 28-36 43-56 13-18 32-30 51-45 13-11 23-24 33-39 12-19 24-36 42-37 13-1 27 9 31 21 5 15-2 32-13 47-11 14-18 31-25 46-9 19-24 32-38 45-15 14-19 31-30 45-12 15-20 21-32 30"/>
+        <path class="skin-contour" fill="url(#thumb-nail)" stroke="#718b71" d="M282 49c6-6 13-9 20-8 10 2 16 9 16 18-3 16-14 29-25 41-7 2-16-4-22-11-4-5-5-9-3-14 4-11 9-20 14-26Z"/>
+        <path d="M279 56c7-8 14-11 23-9 8 2 12 8 13 13l2-4c-1-7-7-13-15-15-8-1-15 2-20 8z" fill="#f9edcb"/>
+        <path class="fine" stroke="#79947a" d="M279 66c-2 5-4 12-5 17m11-18c-3 8-4 13-6 19m11-18c-2 8-5 14-8 22m15-23c-4 11-9 17-12 26m17-21c-4 10-10 18-13 24m16-17c-4 8-7 12-11 16"/>
+        <path class="fine" stroke="#456b60" d="M245 84c8 6 15 19 22 30 6 9 16 17 27 22m-51-48c6 5 13 18 20 28 8 10 16 19 28 24m-52-48c7 6 11 12 16 21m13 13c6 6 14 12 19 14m-50-45c4 3 8 9 11 15m17 20c5 6 10 10 17 14m-106 20c19-1 37 8 44 17 5 6 9 14 10 21m-59-33c20-3 41 7 48 18m-47-9c12-4 22-1 31 5m14 10c4 5 6 8 7 13m-61-23c10-5 20-4 28-1m-81 34c15-4 33-11 49-23m-30 24c17-4 31-15 39-23m-15 29c17-6 27-18 33-25m59-99c-10 13-24 22-35 35m43-25c-8 12-18 18-31 31m36-23c-6 9-14 17-20 22m27-13c-5 6-10 10-14 15m1-69c4-9 8-17 14-25m54 35c-4 11-11 21-15 25"/>
+        <path class="fine" stroke="#f4ecc3" d="M201 153c13-18 35-29 47-45m-41 49c12-14 31-25 43-42m-31 55c16-14 31-21 43-38m-87 56c-12 16-16 22-32 30-16 9-36 17-54 19m103-42c-9 16-21 27-38 34m33-58c12 1 22 5 31 17m-39-19c9-2 23 1 35 8m34-80c9 11 14 26 32 39m-15-58c7-14 18-27 30-31" opacity=".9"/>
+        <path d="M242 99c1 4 5 8 7 11m38 26c-2 7-5 11-10 15" fill="none" stroke="#a45a56" opacity=".66" stroke-width="2" stroke-linecap="round" stroke-dasharray=".4 2.1"/>
+        <!-- The near thumb curves under the outlined crease, leaving the diagram readable. -->
+        <path class="skin-contour" fill="url(#holder)" stroke="#52776a" d="M425 246c-30 3-51-2-71-15-17-11-25-26-41-35-8-5-17-7-30-8-13-1-21-7-21-16-1-8 7-16 18-18 14-3 26 0 41 4 22 7 31 20 51 27 15 6 32 5 53 1"/>
+        <path d="M283 186c18-5 36 5 51 16 14 9 25 24 42 31 15 6 33 7 48 4v9c-29 3-50-2-70-15-17-11-25-26-41-35-8-5-17-7-30-8Z" fill="#658b7c" opacity=".61"/>
+        <path class="skin-contour" fill="url(#thumb-nail)" stroke="#82977e" d="M268 165c8-6 19-7 31-4 3 6 1 11-5 16-11 3-19 1-26-4-2-3-2-5 0-8Z"/>
+        <path class="fine" stroke="#608273" d="M271 166q8-4 22-3m-21 6q7-4 23-3m-22 6q8-3 21-2m11-7q1 8-4 13m8-12q-1 9-4 14m24-5q-4 5-4 11m10-9q-6 5-5 11m11-8q-6 4-6 11m20-1q-4 4-3 9m8-7q-5 4-4 10m19-1c-1 6-2 9-3 11m6-9q0 8-3 12m13 9c10 6 27 9 35 8"/>
+        <path class="fine" stroke="#eee3ba" d="M304 180c18 2 29 8 40 17m-34-22c15 2 26 7 37 16m-31-20c14 3 27 8 35 15m17 11c13 5 28 8 46 5" opacity=".87"/>
+        <path class="callout" d="M246 88 191 61h-52m151 76 41-34h62m-185 74-72-38H31m254-67 37-43h32m-227 164 56-68 46-20m67 74 48 34h59"/>
+        <text x="132" y="56">凤眼<tspan class="small">　桡侧</tspan></text><text x="340" y="99">明眼<tspan class="small">　尺侧</tspan></text>
+        <text x="28" y="135" class="focus-label">大骨空</text><text x="28" y="154" class="small">掌指关节中点</text><text x="56" y="201" class="small">赤白肉际</text><text x="358" y="32" class="small">指甲</text><text x="355" y="227" class="small">指腹轻捏</text>
+        <g class="spot" data-point="feng" role="button" tabindex="0" aria-label="凤眼，传统古籍奇穴" aria-pressed="false" transform="translate(246 88)"><circle class="target" r="22"/><circle class="pulse" r="13"/><circle class="ring" r="6.5"/><circle class="gem" r="3.4"/></g>
+        <g class="spot" data-point="ming" role="button" tabindex="0" aria-label="明眼，传统古籍奇穴" aria-pressed="false" transform="translate(290 137)"><circle class="target" r="22"/><circle class="pulse" r="13"/><circle class="ring" r="6.5"/><circle class="gem" r="3.4"/></g>
+        <g class="spot" data-point="gu" role="button" tabindex="0" aria-label="大骨空 EX-UE5，国标奇穴" aria-pressed="true" transform="translate(208 177)"><circle class="target" r="22"/><circle class="pulse" r="14"/><circle class="ring" r="8"/><rect class="gem" x="-3.5" y="-3.5" width="7" height="7" rx="1.2" transform="rotate(45)"/></g>
+      </svg>
+    </figure>
+    <div class="annotation">
+      <p class="eyeline">拇指背面</p>
+      <h2 class="title" id="thumb-title">拇指三奇穴</h2>
+      <div class="key" role="group" aria-label="选择奇穴">
+        <button type="button" data-point="gu" aria-pressed="true" aria-label="大骨空 EX-UE5，国标奇穴"><span class="token square" aria-hidden="true">国</span>大骨空<span class="code">EX-UE5</span></button>
+        <button type="button" data-point="ming" aria-pressed="false" aria-label="明眼，传统古籍奇穴"><span class="token" aria-hidden="true">古</span>明眼</button>
+        <button type="button" data-point="feng" aria-pressed="false" aria-label="凤眼，传统古籍奇穴"><span class="token" aria-hidden="true">古</span>凤眼</button>
+      </div>
+      <p class="explanation" data-detail="thumb" aria-live="polite">大骨空在拇指背面、靠近手掌的掌指关节中点。</p>
+      <div class="key-legend"><span><i class="token square" aria-hidden="true">国</i>国标奇穴 · GB/T 40997—2021</span><span><i class="token" aria-hidden="true">古</i>传统古籍奇穴</span></div>
+    </div>
+  </article>
+  <footer class="footline">
+    <button type="button" class="guide" aria-pressed="false"><span class="disc" aria-hidden="true">揉</span><span data-guide-label>随息轻揉</span></button>
+    <span class="phase" aria-live="polite" data-phase>点按图中穴位查看定位</span>
+    <button type="button" class="sources" aria-expanded="false" aria-controls="references">定位依据</button>
+  </footer>
+  <ul id="references" class="references" hidden>
+    <li>足三里与横指同身寸，见 <a href="https://www.ntcamsac.ac.cn/upload/std_info/202306192125376309.pdf">GB/T 12346—2021 §5.3.36、§4.2.3</a>。</li>
+    <li>大骨空，见 <a href="https://www.ntcamsac.ac.cn/upload/std_info/202306192147233032.pdf">GB/T 40997—2021 §7.5.5</a>。旧版定位与现行国标有别。</li>
+    <li>明眼、凤眼在此采用<a href="https://dokumen.pub/9787558749551.html">《管氏针灸菁华拾珍》拇指六通穴</a>的尺侧、桡侧标法。两名的侧别在不同资料中有异。凤眼早期位置记录可参看<a href="https://www.zhongyibaodian.com/shouxueshouwenzhenzhi/136-4-2.html">《手穴手纹诊治》所引文献</a>。</li>
+  </ul>
+</main>
+<script>
+  const notes = {
+    st: '先辨认髌韧带外侧的犊鼻，再沿犊鼻至解溪连线向下量 3 寸。',
+    gu: '大骨空在拇指背面、靠近手掌的掌指关节中点。',
+    ming: '明眼在指间关节横纹的尺侧端，朝向食指。图示采用管氏定位。',
+    feng: '凤眼在指间关节横纹的桡侧端，远离食指。图示采用管氏定位。'
+  };
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+  function tap(duration) {
+    if (!reducedMotion.matches && navigator.vibrate) navigator.vibrate(duration);
+  }
+  function activate(button) {
+    const id = button.dataset.point;
+    const card = button.closest('[data-case]');
+    card.querySelectorAll('[data-point]').forEach(item => {
+      item.setAttribute('aria-pressed', String(item.dataset.point === id));
+      item.classList.remove('lit');
+    });
+    card.querySelector('[data-detail]').textContent = notes[id];
+    const spot = card.querySelector(`.spot[data-point="${id}"]`);
+    requestAnimationFrame(() => requestAnimationFrame(() => {
+      if (spot.getAttribute('aria-pressed') === 'true') spot.classList.add('lit');
+    }));
+    tap(14);
+  }
+  document.querySelectorAll('[data-point]').forEach(button => {
+    button.addEventListener('click', () => activate(button));
+    if (button.matches('.spot')) button.addEventListener('keydown', event => {
+      if (event.key === 'Enter' || event.key === ' ') {
+        event.preventDefault();
+        activate(button);
+      }
+    });
+  });
+  const filter = document.querySelector('.filter');
+  const options = [...filter.querySelectorAll('[data-filter]')];
+  options.forEach(option => option.addEventListener('click', () => {
+    options.forEach(button => button.setAttribute('aria-pressed', String(button === option)));
+    filter.querySelector('[data-filter-label]').textContent = option.textContent;
+    document.querySelectorAll('[data-case]').forEach(card => {
+      card.hidden = option.dataset.filter !== 'all' && option.dataset.filter !== card.dataset.case;
+    });
+    filter.open = false;
+    filter.querySelector('summary').focus();
+  }));
+  const measure = document.querySelector('.measure-toggle');
+  measure.addEventListener('click', () => {
+    const show = measure.getAttribute('aria-pressed') === 'false';
+    measure.setAttribute('aria-pressed', String(show));
+    measure.closest('.knee').classList.toggle('hide-measure', !show);
+    document.querySelector('#measure-layer').setAttribute('aria-hidden', String(!show));
+    tap(12);
+  });
+  const sourceToggle = document.querySelector('.sources');
+  sourceToggle.addEventListener('click', () => {
+    const open = sourceToggle.getAttribute('aria-expanded') === 'false';
+    sourceToggle.setAttribute('aria-expanded', String(open));
+    document.querySelector('#references').hidden = !open;
+  });
+  const guide = document.querySelector('.guide');
+  const phase = document.querySelector('[data-phase]');
+  let timer;
+  guide.addEventListener('click', () => {
+    const active = guide.getAttribute('aria-pressed') === 'false';
+    guide.setAttribute('aria-pressed', String(active));
+    guide.querySelector('[data-guide-label]').textContent = active ? '结束引导' : '随息轻揉';
+    clearInterval(timer);
+    phase.textContent = active ? '吸气 · 指腹贴合' : '点按图中穴位查看定位';
+    if (!active) return;
+    tap(22);
+    let inhale = true;
+    timer = setInterval(() => {
+      inhale = !inhale;
+      phase.textContent = inhale ? '吸气 · 指腹贴合' : '呼气 · 轻揉松开';
+    }, 4000);
+  });
+</script>
+</body>
+</html>

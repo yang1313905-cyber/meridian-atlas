@@ -1,0 +1,1130 @@
+{
+  "researcher": "Astra 6.2",
+  "batch": 1,
+  "meridians": [
+    {
+      "id": "LU",
+      "code": "LU",
+      "altCode": "",
+      "nameZh": "手太阴肺经",
+      "pinyin": "shǒu tài yīn fèi jīng",
+      "category": "手三阴",
+      "pathwaySummary": "传统循行起于中焦，联系大肠与肺，从胸前出腋下，沿上肢前外侧至拇指桡侧。",
+      "mainIndications": [
+        "咳嗽、气喘",
+        "胸部及上肢循行部位不适"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "LI",
+      "code": "LI",
+      "altCode": "",
+      "nameZh": "手阳明大肠经",
+      "pinyin": "shǒu yáng míng dà cháng jīng",
+      "category": "手三阳",
+      "pathwaySummary": "从示指桡侧经手背、前臂桡侧、肘外侧上肩，分支上颈、入下齿并至对侧鼻旁。",
+      "mainIndications": [
+        "齿痛、鼻部不适",
+        "上肢外侧疼痛"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "ST",
+      "code": "ST",
+      "altCode": "",
+      "nameZh": "足阳明胃经",
+      "pinyin": "zú yáng míng wèi jīng",
+      "category": "足三阳",
+      "pathwaySummary": "从鼻旁经面、颈下行，体表主线沿胸腹前面、大腿前面和小腿前外侧至第二趾。",
+      "mainIndications": [
+        "胃痛、腹胀",
+        "面口及下肢循行部位不适"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "SP",
+      "code": "SP",
+      "altCode": "",
+      "nameZh": "足太阴脾经",
+      "pinyin": "zú tài yīn pí jīng",
+      "category": "足三阴",
+      "pathwaySummary": "从足大趾内侧缘经内踝前方，沿下肢内侧上行入腹，联系脾胃，上达舌部。",
+      "mainIndications": [
+        "腹胀、便溏",
+        "下肢内侧不适"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "HT",
+      "code": "HT",
+      "altCode": "",
+      "nameZh": "手少阴心经",
+      "pinyin": "shǒu shào yīn xīn jīng",
+      "category": "手三阴",
+      "pathwaySummary": "传统循行起于心中，体表支从腋下沿上臂及前臂内侧后缘至小指桡侧端。",
+      "mainIndications": [
+        "心悸、不寐",
+        "上肢内侧循行部位疼痛"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "SI",
+      "code": "SI",
+      "altCode": "",
+      "nameZh": "手太阳小肠经",
+      "pinyin": "shǒu tài yáng xiǎo cháng jīng",
+      "category": "手三阳",
+      "pathwaySummary": "从小指尺侧缘沿手背尺侧、上肢后内侧上行，绕肩胛，经颈上面，分支至耳及目内眦。",
+      "mainIndications": [
+        "肩胛、颈项疼痛",
+        "耳部不适"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "BL",
+      "code": "BL",
+      "altCode": "",
+      "nameZh": "足太阳膀胱经",
+      "pinyin": "zú tài yáng páng guāng jīng",
+      "category": "足三阳",
+      "pathwaySummary": "从目内眦上额越巅至项部，背部两条支线沿脊柱两旁下行，经臀、腘窝和小腿后侧，绕外踝后方至足小趾。",
+      "mainIndications": [
+        "头项痛",
+        "腰背及下肢后侧疼痛",
+        "小便异常"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "KI",
+      "code": "KI",
+      "altCode": "",
+      "nameZh": "足少阴肾经",
+      "pinyin": "zú shào yīn shèn jīng",
+      "category": "足三阴",
+      "pathwaySummary": "从足小趾下方斜入足心，经内踝后方，沿下肢内侧后缘上行，联系肾与膀胱，体表穴列分布于腹胸部。",
+      "mainIndications": [
+        "腰膝不适",
+        "咽部不适",
+        "小便异常"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "PC",
+      "code": "PC",
+      "altCode": "",
+      "nameZh": "手厥阴心包经",
+      "pinyin": "shǒu jué yīn xīn bāo jīng",
+      "category": "手三阴",
+      "pathwaySummary": "从胸中出胁，经腋下沿上肢内侧中线下行，入掌中，至中指端。",
+      "mainIndications": [
+        "心悸、胸闷",
+        "胃痛、呕吐"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "TE",
+      "code": "TE",
+      "altCode": "SJ",
+      "nameZh": "手少阳三焦经",
+      "pinyin": "shǒu shào yáng sān jiāo jīng",
+      "category": "手三阳",
+      "pathwaySummary": "从环指尺侧端经手背、前臂背侧上行至肘肩，经颈项绕耳，分支达眉梢。",
+      "mainIndications": [
+        "耳鸣、耳聋",
+        "肩臂外侧疼痛"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "GB",
+      "code": "GB",
+      "altCode": "",
+      "nameZh": "足少阳胆经",
+      "pinyin": "zú shào yáng dǎn jīng",
+      "category": "足三阳",
+      "pathwaySummary": "从目外眦起，在头侧及耳周往返，经肩、胁肋、髋部，沿下肢外侧至第四趾。",
+      "mainIndications": [
+        "偏头痛",
+        "胁肋、髋及下肢外侧疼痛"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "LR",
+      "code": "LR",
+      "altCode": "",
+      "nameZh": "足厥阴肝经",
+      "pinyin": "zú jué yīn gān jīng",
+      "category": "足三阴",
+      "pathwaySummary": "从足大趾外侧经足背、内踝前方，沿下肢内侧上行，经阴部入小腹，联系肝胆，上达目系及头顶。",
+      "mainIndications": [
+        "胁痛",
+        "月经不调",
+        "少腹疼痛"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "CV",
+      "code": "CV",
+      "altCode": "RN",
+      "nameZh": "任脉",
+      "pinyin": "rèn mài",
+      "category": "奇经八脉",
+      "pathwaySummary": "传统循行起于胞中，下出会阴，沿腹、胸、颈前正中线上行至下唇附近。",
+      "mainIndications": [
+        "少腹、盆腔相关病证",
+        "胸腹及咽喉不适"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "GV",
+      "code": "GV",
+      "altCode": "DU",
+      "nameZh": "督脉",
+      "pinyin": "dū mài",
+      "category": "奇经八脉",
+      "pathwaySummary": "传统循行起于胞中，下出会阴，沿脊柱后正中线上行，经项、头顶、前额、鼻至上齿龈。",
+      "mainIndications": [
+        "腰脊、头项疼痛",
+        "传统神志病证"
+      ],
+      "sourceRef": "GB/T 12346—2021《经穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    },
+    {
+      "id": "EX",
+      "code": "EX",
+      "altCode": "",
+      "nameZh": "经外奇穴",
+      "pinyin": "jīng wài qí xué",
+      "category": "经外奇穴",
+      "pathwaySummary": "十四经穴之外、有独立名称和明确定位的穴位总类，各穴分布于不同部位，无共同循行路线。",
+      "mainIndications": [
+        "传统主治按各个奇穴分别记载"
+      ],
+      "sourceRef": "GB/T 40997—2021《经外奇穴名称与定位》（名称与定位）；全国中医药行业高等教育规划教材《针灸学》（循行及传统主治概述）"
+    }
+  ],
+  "acupoints": [
+    {
+      "code": "LU5",
+      "altCodes": [],
+      "nameZh": "尺泽",
+      "aliases": [],
+      "pinyin": "chǐ zé",
+      "meridianId": "LU",
+      "specialPointTags": [
+        "合穴"
+      ],
+      "bodyRegion": "上肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "肘前区，肘横纹上，肱二头肌腱桡侧缘凹陷中。",
+      "quickFindGuide": "屈肘，摸到肘窝中央的粗筋，取其靠拇指侧缘。",
+      "indications": [
+        "咳嗽、气喘",
+        "肘臂挛痛"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "坐位微屈肘、掌心向上，用对侧指腹轻触肌腱外缘。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "避开可见静脉与搏动处，不向肘窝深处按。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，LU5 尺泽",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，LU5",
+        "全国中医药行业高等教育规划教材《针灸学》，手太阴肺经·尺泽（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "LU7",
+      "altCodes": [],
+      "nameZh": "列缺",
+      "aliases": [],
+      "pinyin": "liè quē",
+      "meridianId": "LU",
+      "specialPointTags": [
+        "络穴",
+        "八脉交会穴（通任脉）"
+      ],
+      "bodyRegion": "上肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "前臂桡侧，腕掌侧远端横纹上1.5寸，拇短伸肌腱与拇长展肌腱之间的凹陷中。",
+      "quickFindGuide": "沿拇指侧腕骨突起向肘方向摸，在突起近端、两条肌腱之间找浅沟。",
+      "indications": [
+        "头痛、项强",
+        "咳嗽"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "前臂侧放、拇指向上，用对侧指腹在浅沟轻揉。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "浅表神经敏感，出现向拇指放射的麻电感即停。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，LU7 列缺",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，LU7",
+        "全国中医药行业高等教育规划教材《针灸学》，手太阴肺经·列缺（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。“寸”为骨度分寸，依本人体表标志按比例折量。"
+    },
+    {
+      "code": "LU9",
+      "altCodes": [],
+      "nameZh": "太渊",
+      "aliases": [],
+      "pinyin": "tài yuān",
+      "meridianId": "LU",
+      "specialPointTags": [
+        "输穴",
+        "原穴",
+        "八会穴（脉会）"
+      ],
+      "bodyRegion": "上肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "腕前外侧，桡骨茎突与舟骨之间，拇长展肌腱尺侧凹陷中。",
+      "quickFindGuide": "掌心朝上，在腕横纹拇指端辨认桡动脉搏动，穴区靠搏动的拇指侧。",
+      "indications": [
+        "咳嗽、气喘",
+        "腕臂痛"
+      ],
+      "acupressure": {
+        "method": "指腹轻触",
+        "postureAndSteps": "前臂平放，辨清搏动后，仅用指腹轻触旁边皮肤。",
+        "intensity": "仅接触皮肤表面，无压迫感。",
+        "duration": "短暂轻触即移开，不持续施压。"
+      },
+      "cautions": [
+        "紧邻桡动脉，勿压搏动点。",
+        "分辨不清则跳过。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，LU9 太渊",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，LU9",
+        "全国中医药行业高等教育规划教材《针灸学》，手太阴肺经·太渊（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "LU10",
+      "altCodes": [],
+      "nameZh": "鱼际",
+      "aliases": [],
+      "pinyin": "yú jì",
+      "meridianId": "LU",
+      "specialPointTags": [
+        "荥穴"
+      ],
+      "bodyRegion": "上肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "手外侧，第1掌骨桡侧中点，赤白肉际处。",
+      "quickFindGuide": "沿拇指根向腕摸到第一掌骨，取骨中段靠手掌与手背皮肤交界处。",
+      "indications": [
+        "咽喉肿痛",
+        "咳嗽"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "掌心朝上，用对侧指腹沿鱼际边缘轻揉。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "避开破损皮肤，拇指根急性扭伤时跳过。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，LU10 鱼际",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，LU10",
+        "全国中医药行业高等教育规划教材《针灸学》，手太阴肺经·鱼际（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "LI4",
+      "altCodes": [],
+      "nameZh": "合谷",
+      "aliases": [],
+      "pinyin": "hé gǔ",
+      "meridianId": "LI",
+      "specialPointTags": [
+        "原穴"
+      ],
+      "bodyRegion": "上肢部",
+      "primaryView": "back",
+      "bilateral": true,
+      "standardLocation": "手背，第2掌骨桡侧的中点处。",
+      "quickFindGuide": "沿示指掌骨朝拇指的一侧摸至骨干中点。",
+      "indications": [
+        "头面痛、齿痛",
+        "上肢疼痛"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "手掌放松，用另一手拇指腹贴骨旁软组织轻揉。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "孕期避免自行刺激合谷。",
+        "勿用力掐虎口。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，LI4 合谷",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，LI4",
+        "全国中医药行业高等教育规划教材《针灸学》，手阳明大肠经·合谷（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "LI10",
+      "altCodes": [],
+      "nameZh": "手三里",
+      "aliases": [],
+      "pinyin": "shǒu sān lǐ",
+      "meridianId": "LI",
+      "specialPointTags": [],
+      "bodyRegion": "上肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "前臂后外侧，阳溪与曲池连线上，肘横纹下2寸。",
+      "quickFindGuide": "微屈肘，由曲池沿前臂拇指侧向腕量2骨度分寸。",
+      "indications": [
+        "肘臂疼痛",
+        "腹痛、腹泻"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "前臂侧放，以对侧指腹在肌肉上小幅轻揉。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "避开伤处。",
+        "出现向手背放射的麻痛即停。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，LI10 手三里",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，LI10",
+        "全国中医药行业高等教育规划教材《针灸学》，手阳明大肠经·手三里（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。“寸”为骨度分寸，依本人体表标志按比例折量。"
+    },
+    {
+      "code": "LI11",
+      "altCodes": [],
+      "nameZh": "曲池",
+      "aliases": [],
+      "pinyin": "qū chí",
+      "meridianId": "LI",
+      "specialPointTags": [
+        "合穴"
+      ],
+      "bodyRegion": "上肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "肘区，尺泽与肱骨外上髁连线的中点处。",
+      "quickFindGuide": "屈肘，摸到肘外侧骨突，再找肱二头肌腱外侧的尺泽，取二者中点。",
+      "indications": [
+        "肘臂疼痛",
+        "皮肤瘙痒"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "屈肘搁桌，用对侧指腹轻揉肘外侧穴区。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "避开骨突和局部急性肿痛处。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，LI11 曲池",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，LI11",
+        "全国中医药行业高等教育规划教材《针灸学》，手阳明大肠经·曲池（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "LI20",
+      "altCodes": [],
+      "nameZh": "迎香",
+      "aliases": [],
+      "pinyin": "yíng xiāng",
+      "meridianId": "LI",
+      "specialPointTags": [],
+      "bodyRegion": "头面部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "面部，鼻翼外缘中点旁，鼻唇沟中。",
+      "quickFindGuide": "平视，在鼻翼外缘半高处向外摸到鼻唇沟。",
+      "indications": [
+        "鼻塞、鼻渊",
+        "口面部不适"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "坐直，用双侧示指指腹在沟内轻作小圈。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "勿堵住鼻孔。",
+        "鼻周感染或近期鼻部手术时跳过。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，LI20 迎香",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，LI20",
+        "全国中医药行业高等教育规划教材《针灸学》，手阳明大肠经·迎香（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "ST25",
+      "altCodes": [],
+      "nameZh": "天枢",
+      "aliases": [],
+      "pinyin": "tiān shū",
+      "meridianId": "ST",
+      "specialPointTags": [
+        "大肠募穴"
+      ],
+      "bodyRegion": "胸腹部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "腹部，横平脐中，前正中线旁开2寸。",
+      "quickFindGuide": "仰卧，从肚脐中心水平向两侧各量2骨度分寸。",
+      "indications": [
+        "腹胀、腹痛",
+        "便秘、腹泻"
+      ],
+      "acupressure": {
+        "method": "掌摩",
+        "postureAndSteps": "仰卧屈膝、放松腹壁，掌面在穴区轻摩。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "孕期避免自行按腹。",
+        "突发腹痛、腹部术后未愈时跳过。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，ST25 天枢",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，ST25",
+        "全国中医药行业高等教育规划教材《针灸学》，足阳明胃经·天枢（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。“寸”为骨度分寸，依本人体表标志按比例折量。"
+    },
+    {
+      "code": "ST36",
+      "altCodes": [],
+      "nameZh": "足三里",
+      "aliases": [],
+      "pinyin": "zú sān lǐ",
+      "meridianId": "ST",
+      "specialPointTags": [
+        "合穴",
+        "胃下合穴"
+      ],
+      "bodyRegion": "下肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "小腿前外侧，犊鼻下3寸，犊鼻与解溪连线上。",
+      "quickFindGuide": "坐位屈膝，找髌韧带外侧膝眼，沿其至踝前横纹中央的连线向下量3寸。",
+      "indications": [
+        "胃痛、腹胀",
+        "膝胫疼痛"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "屈膝放松小腿，以指腹在胫骨外侧肌肉上轻揉。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "避开胫骨骨缘和破损皮肤。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，ST36 足三里",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，ST36",
+        "全国中医药行业高等教育规划教材《针灸学》，足阳明胃经·足三里（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。“寸”为骨度分寸，依本人体表标志按比例折量。"
+    },
+    {
+      "code": "ST40",
+      "altCodes": [],
+      "nameZh": "丰隆",
+      "aliases": [],
+      "pinyin": "fēng lóng",
+      "meridianId": "ST",
+      "specialPointTags": [
+        "络穴"
+      ],
+      "bodyRegion": "下肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "小腿前外侧，外踝尖上8寸，胫骨前肌外缘。",
+      "quickFindGuide": "取外踝尖到腘横纹高度的中段，轻抬脚尖辨认胫骨前肌，再放松找其外缘。",
+      "indications": [
+        "咳嗽痰多",
+        "眩晕"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "坐位支撑小腿，放松后用指腹轻揉肌缘。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "单侧小腿突发红肿、热痛时勿揉，应就医。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，ST40 丰隆",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，ST40",
+        "全国中医药行业高等教育规划教材《针灸学》，足阳明胃经·丰隆（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。“寸”为骨度分寸，依本人体表标志按比例折量。"
+    },
+    {
+      "code": "ST44",
+      "altCodes": [],
+      "nameZh": "内庭",
+      "aliases": [],
+      "pinyin": "nèi tíng",
+      "meridianId": "ST",
+      "specialPointTags": [
+        "荥穴"
+      ],
+      "bodyRegion": "下肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "足背，第2、3趾间，趾蹼缘后方赤白肉际处。",
+      "quickFindGuide": "从第二、三脚趾之间向足背摸，在趾蹼缘近端取穴。",
+      "indications": [
+        "齿痛",
+        "足背肿痛"
+      ],
+      "acupressure": {
+        "method": "指腹轻触",
+        "postureAndSteps": "坐位放松足趾，用指腹轻触趾蹼后缘。",
+        "intensity": "仅接触皮肤表面，无压迫感。",
+        "duration": "短暂轻触即移开，不持续施压。"
+      },
+      "cautions": [
+        "趾间浸渍、真菌感染或破皮时跳过。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，ST44 内庭",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，ST44",
+        "全国中医药行业高等教育规划教材《针灸学》，足阳明胃经·内庭（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "SP4",
+      "altCodes": [],
+      "nameZh": "公孙",
+      "aliases": [],
+      "pinyin": "gōng sūn",
+      "meridianId": "SP",
+      "specialPointTags": [
+        "络穴",
+        "八脉交会穴（通冲脉）"
+      ],
+      "bodyRegion": "下肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "足内侧，第1跖骨底前下缘赤白肉际处。",
+      "quickFindGuide": "从大趾向足跟沿第一跖骨摸，找到跖骨底突起，取其朝脚趾且略偏足底的一侧。",
+      "indications": [
+        "胃痛、呕吐",
+        "腹痛、腹泻"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "坐位托住足，拇指腹在骨缘旁轻揉。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "骨折、急性扭伤或足部溃疡时跳过。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，SP4 公孙",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，SP4",
+        "全国中医药行业高等教育规划教材《针灸学》，足太阴脾经·公孙（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "SP6",
+      "altCodes": [],
+      "nameZh": "三阴交",
+      "aliases": [],
+      "pinyin": "sān yīn jiāo",
+      "meridianId": "SP",
+      "specialPointTags": [
+        "足三阴经交会穴"
+      ],
+      "bodyRegion": "下肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "小腿内侧，内踝尖上3寸，胫骨内侧缘后际。",
+      "quickFindGuide": "从内踝尖向膝量3骨度分寸，指腹沿胫骨内侧面移至其后缘。",
+      "indications": [
+        "月经不调",
+        "腹胀、腹泻"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "坐位放松小腿，用指腹在骨缘后方轻揉。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "孕期避免自行刺激三阴交。",
+        "避开曲张静脉。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，SP6 三阴交",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，SP6",
+        "全国中医药行业高等教育规划教材《针灸学》，足太阴脾经·三阴交（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。“寸”为骨度分寸，依本人体表标志按比例折量。"
+    },
+    {
+      "code": "SP9",
+      "altCodes": [],
+      "nameZh": "阴陵泉",
+      "aliases": [],
+      "pinyin": "yīn líng quán",
+      "meridianId": "SP",
+      "specialPointTags": [
+        "合穴"
+      ],
+      "bodyRegion": "下肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "小腿内侧，胫骨内侧髁下缘与胫骨内侧缘之间的凹陷中。",
+      "quickFindGuide": "手指沿小腿内侧骨缘向膝上滑，到骨头向内膨大处下方的凹陷。",
+      "indications": [
+        "腹胀、水肿",
+        "膝痛"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "屈膝坐稳，用指腹贴近骨缘下方轻揉。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "不向膝后深压。",
+        "新发单侧腿肿应就医。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，SP9 阴陵泉",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，SP9",
+        "全国中医药行业高等教育规划教材《针灸学》，足太阴脾经·阴陵泉（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "SP10",
+      "altCodes": [],
+      "nameZh": "血海",
+      "aliases": [],
+      "pinyin": "xuè hǎi",
+      "meridianId": "SP",
+      "specialPointTags": [],
+      "bodyRegion": "下肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "股前内侧，髌底内侧端上2寸，股内侧肌隆起处。",
+      "quickFindGuide": "摸到髌骨上内角，向大腿方向量2骨度分寸，取内侧肌肉隆起。",
+      "indications": [
+        "月经不调",
+        "皮肤瘙痒"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "坐位膝微屈，大腿放松后以指腹轻揉。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "明显瘀斑或新近肌肉损伤处勿揉。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，SP10 血海",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，SP10",
+        "全国中医药行业高等教育规划教材《针灸学》，足太阴脾经·血海（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。“寸”为骨度分寸，依本人体表标志按比例折量。"
+    },
+    {
+      "code": "HT7",
+      "altCodes": [],
+      "nameZh": "神门",
+      "aliases": [],
+      "pinyin": "shén mén",
+      "meridianId": "HT",
+      "specialPointTags": [
+        "输穴",
+        "原穴"
+      ],
+      "bodyRegion": "上肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "腕前区，腕掌侧远端横纹尺侧端，尺侧腕屈肌腱桡侧缘。",
+      "quickFindGuide": "掌心向上，摸到小指侧腕部的豌豆骨，在其近端腕纹处找肌腱朝拇指的一侧。",
+      "indications": [
+        "心悸、不寐",
+        "腕部不适"
+      ],
+      "acupressure": {
+        "method": "指腹轻触",
+        "postureAndSteps": "前臂平托，以对侧指腹轻触穴区皮肤。",
+        "intensity": "仅接触皮肤表面，无压迫感。",
+        "duration": "短暂轻触即移开，不持续施压。"
+      },
+      "cautions": [
+        "邻近尺动脉和尺神经，避开搏动。",
+        "小指、环指出现麻感即停。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，HT7 神门",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，HT7",
+        "全国中医药行业高等教育规划教材《针灸学》，手少阴心经·神门（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "HT3",
+      "altCodes": [],
+      "nameZh": "少海",
+      "aliases": [],
+      "pinyin": "shào hǎi",
+      "meridianId": "HT",
+      "specialPointTags": [
+        "合穴"
+      ],
+      "bodyRegion": "上肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "肘前内侧，肘横纹内侧端与肱骨内上髁连线的中点。",
+      "quickFindGuide": "屈肘掌心向上，在肘内侧骨突与肘横纹内端之间取中点。",
+      "indications": [
+        "肘臂挛痛",
+        "心痛（传统主治）"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "屈肘支撑前臂，指腹轻揉骨突前方的软组织。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "避开内上髁后方的尺神经沟。",
+        "新发胸痛应及时就医。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，HT3 少海",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，HT3",
+        "全国中医药行业高等教育规划教材《针灸学》，手少阴心经·少海（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "SI3",
+      "altCodes": [],
+      "nameZh": "后溪",
+      "aliases": [],
+      "pinyin": "hòu xī",
+      "meridianId": "SI",
+      "specialPointTags": [
+        "输穴",
+        "八脉交会穴（通督脉）"
+      ],
+      "bodyRegion": "上肢部",
+      "primaryView": "back",
+      "bilateral": true,
+      "standardLocation": "手内侧，第5掌指关节尺侧近端赤白肉际凹陷中。",
+      "quickFindGuide": "轻握空拳，小指掌指关节后方、手掌横纹尺侧端附近取穴。",
+      "indications": [
+        "头项强痛",
+        "腰背痛"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "手松握，用对侧拇指腹轻揉小指侧掌缘。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "第五掌骨或小指关节受伤时避开。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，SI3 后溪",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，SI3",
+        "全国中医药行业高等教育规划教材《针灸学》，手太阳小肠经·后溪（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "SI11",
+      "altCodes": [],
+      "nameZh": "天宗",
+      "aliases": [],
+      "pinyin": "tiān zōng",
+      "meridianId": "SI",
+      "specialPointTags": [],
+      "bodyRegion": "颈肩部",
+      "primaryView": "back",
+      "bilateral": true,
+      "standardLocation": "肩胛区，肩胛冈中点与肩胛骨下角连线上，上1/3与下2/3交点处。",
+      "quickFindGuide": "先辨认肩胛冈与肩胛骨下角，沿冈中点向下角约三分之一处找冈下窝。",
+      "indications": [
+        "肩胛疼痛",
+        "肩臂不适"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "坐位垂肩，对侧手能自然触及时，以指腹在肩胛骨面轻揉。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "够不到时跳过，勿强行扭肩或借硬物顶压。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，SI11 天宗",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，SI11",
+        "全国中医药行业高等教育规划教材《针灸学》，手太阳小肠经·天宗（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "BL2",
+      "altCodes": [],
+      "nameZh": "攒竹",
+      "aliases": [],
+      "pinyin": "cuán zhú",
+      "meridianId": "BL",
+      "specialPointTags": [],
+      "bodyRegion": "头面部",
+      "primaryView": "front",
+      "bilateral": true,
+      "standardLocation": "面部，眉头凹陷中，额切迹处。",
+      "quickFindGuide": "从鼻根旁向上触及眉头，只在眉头骨缘表面定位。",
+      "indications": [
+        "眉棱骨痛、头痛",
+        "目部不适"
+      ],
+      "acupressure": {
+        "method": "指腹轻触",
+        "postureAndSteps": "闭眼放松，指腹轻贴眉头骨面，不向下推。",
+        "intensity": "仅接触皮肤表面，无压迫感。",
+        "duration": "短暂轻触即移开，不持续施压。"
+      },
+      "cautions": [
+        "禁止按眼球、压入眼眶或抠压切迹。",
+        "突发眼痛或视力变化及时就医。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，BL2 攒竹",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，BL2",
+        "全国中医药行业高等教育规划教材《针灸学》，足太阳膀胱经·攒竹（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "BL10",
+      "altCodes": [],
+      "nameZh": "天柱",
+      "aliases": [],
+      "pinyin": "tiān zhù",
+      "meridianId": "BL",
+      "specialPointTags": [],
+      "bodyRegion": "颈肩部",
+      "primaryView": "back",
+      "bilateral": true,
+      "standardLocation": "颈后区，横平第2颈椎棘突上际，斜方肌外缘凹陷中。",
+      "quickFindGuide": "微低头，从后正中向两侧找枕骨下方的肌缘；准确节段宜由专业人员确认。",
+      "indications": [
+        "后头痛、项强",
+        "肩背不适"
+      ],
+      "acupressure": {
+        "method": "指腹轻触",
+        "postureAndSteps": "坐直，保持颈部自然，仅以指腹轻贴后颈肌表。",
+        "intensity": "仅接触皮肤表面，无压迫感。",
+        "duration": "短暂轻触即移开，不持续施压。"
+      },
+      "cautions": [
+        "勿向深部、颈前或颈侧按压，勿扳颈。",
+        "外伤或眩晕时跳过。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，BL10 天柱",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，BL10",
+        "全国中医药行业高等教育规划教材《针灸学》，足太阳膀胱经·天柱（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    },
+    {
+      "code": "BL13",
+      "altCodes": [],
+      "nameZh": "肺俞",
+      "aliases": [],
+      "pinyin": "fèi shù",
+      "meridianId": "BL",
+      "specialPointTags": [
+        "肺背俞穴"
+      ],
+      "bodyRegion": "腰背部",
+      "primaryView": "back",
+      "bilateral": true,
+      "standardLocation": "脊柱区，第3胸椎棘突下，后正中线旁开1.5寸。",
+      "quickFindGuide": "先由专业人员确认第3胸椎棘突，在其下缘水平两侧定位。",
+      "indications": [
+        "咳嗽、气喘",
+        "背部不适"
+      ],
+      "acupressure": {
+        "method": "指腹轻揉",
+        "postureAndSteps": "坐位放松双肩，仅在自然可及时以指腹轻摩肌表；难以触及就跳过。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "勿用硬球顶压胸背。",
+        "突发呼吸困难应及时就医。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，BL13 肺俞",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，BL13",
+        "全国中医药行业高等教育规划教材《针灸学》，足太阳膀胱经·肺俞（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。“寸”为骨度分寸，依本人体表标志按比例折量。"
+    },
+    {
+      "code": "BL23",
+      "altCodes": [],
+      "nameZh": "肾俞",
+      "aliases": [],
+      "pinyin": "shèn shù",
+      "meridianId": "BL",
+      "specialPointTags": [
+        "肾背俞穴"
+      ],
+      "bodyRegion": "腰背部",
+      "primaryView": "back",
+      "bilateral": true,
+      "standardLocation": "脊柱区，第2腰椎棘突下，后正中线旁开1.5寸。",
+      "quickFindGuide": "先确认第2腰椎棘突，取其下缘水平两侧腰肌处；腰带高度只能粗略参考。",
+      "indications": [
+        "腰痛",
+        "耳鸣、小便异常"
+      ],
+      "acupressure": {
+        "method": "掌摩",
+        "postureAndSteps": "坐位腰部放松，以双掌贴腰后肌肉轻摩。",
+        "intensity": "轻到皮肤可随指腹或掌面微动，以舒适、无痛为限。",
+        "duration": "轻揉或轻摩数秒后松开，根据舒适度结束。"
+      },
+      "cautions": [
+        "孕期避免自行按揉腰骶部。",
+        "腰部外伤或发热伴腰痛时应就医。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，BL23 肾俞",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，BL23",
+        "全国中医药行业高等教育规划教材《针灸学》，足太阳膀胱经·肾俞（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。“寸”为骨度分寸，依本人体表标志按比例折量。"
+    },
+    {
+      "code": "BL40",
+      "altCodes": [],
+      "nameZh": "委中",
+      "aliases": [],
+      "pinyin": "wěi zhōng",
+      "meridianId": "BL",
+      "specialPointTags": [
+        "合穴",
+        "膀胱下合穴"
+      ],
+      "bodyRegion": "下肢部",
+      "primaryView": "back",
+      "bilateral": true,
+      "standardLocation": "膝后区，腘横纹中点。",
+      "quickFindGuide": "微屈膝，在膝后横纹两端之间找中点。",
+      "indications": [
+        "腰背痛",
+        "膝后及下肢疼痛"
+      ],
+      "acupressure": {
+        "method": "指腹轻触",
+        "postureAndSteps": "坐位微屈膝、腿有支撑，指腹仅轻贴横纹表面后移开。",
+        "intensity": "仅接触皮肤表面，无压迫感。",
+        "duration": "短暂轻触即移开，不持续施压。"
+      },
+      "cautions": [
+        "腘窝深部有重要血管和神经，勿点压、捏揉或持续压迫。",
+        "小腿单侧肿痛时跳过并就医。"
+      ],
+      "sources": [
+        "GB/T 12346—2021《经穴名称与定位》，BL40 委中",
+        "WHO Regional Office for the Western Pacific, WHO Standard Acupuncture Point Locations in the Western Pacific Region (2008), https://iris.who.int/handle/10665/353407，BL40",
+        "全国中医药行业高等教育规划教材《针灸学》，足太阳膀胱经·委中（传统主治与特定穴）",
+        "全国中医药行业高等教育规划教材《推拿学》（手法背景）"
+      ],
+      "uncertainNotes": "定位为标准要点的转述，未逐条核对原文。主治为传统针灸用途；自我触按的步骤、力度与时长为保守建议，无标准疗程含义。"
+    }
+  ]
+}

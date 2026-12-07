@@ -1,0 +1,706 @@
+{
+  "researcher": "Astra 6.2",
+  "batch": 3,
+  "discomfortScenarios": [
+    {
+      "id": "headache",
+      "title": "头痛/偏头痛",
+      "bodyPart": "头面部",
+      "keywords": [
+        "头疼",
+        "偏头疼",
+        "太阳穴胀",
+        "半边头痛",
+        "额头胀痛"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "EX-HN5"
+        ],
+        "secondary": [
+          "TE5"
+        ]
+      },
+      "rationale": "颞侧疼痛体现近取太阳、远取手少阳外关的配穴思路；头痛部位和伴随症状会影响取穴。",
+      "selfCareTips": [
+        "熟悉的轻度头痛可在安静避光处休息。",
+        "记录起病时间、持续时间和伴随症状。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "突然发作并在一分钟内达到高峰的剧烈头痛。",
+        "头痛伴口角歪斜、言语不清，或发热伴明显颈强。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "neck-shoulder-stiffness",
+      "title": "颈肩僵硬/酸痛",
+      "bodyPart": "颈肩部",
+      "keywords": [
+        "肩颈酸",
+        "脖子僵",
+        "肩膀紧",
+        "低头脖子疼",
+        "颈肩发沉"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "SI3"
+        ],
+        "secondary": [
+          "TE5"
+        ]
+      },
+      "rationale": "颈项后侧不舒可循手太阳经远取后溪，偏侧不舒可参考手少阳外关。",
+      "selfCareTips": [
+        "定时改变坐姿，在舒适范围内缓慢活动。",
+        "避免用力扳颈、按压颈前或颈侧。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "外伤后颈痛伴四肢麻木、无力。",
+        "突然颈痛伴复视、言语不清或走路不稳。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "insomnia",
+      "title": "失眠/多梦难入睡",
+      "bodyPart": "全身调理",
+      "keywords": [
+        "睡不着",
+        "入睡难",
+        "老做梦",
+        "夜里老醒",
+        "睡不踏实"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "HT7"
+        ],
+        "secondary": [
+          "GV24+"
+        ]
+      },
+      "rationale": "神门与印堂体现不寐常用的安神取穴思路；仅凭多梦无法判断证型。",
+      "selfCareTips": [
+        "固定起床时间，下午和晚上减少咖啡因。",
+        "反复失眠影响白天功能时安排就诊。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "连续几乎不眠且出现幻觉、明显意识混乱或危险行为。",
+        "伴有迫切的自伤念头或已采取自伤行动。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "eye-strain",
+      "title": "眼睛干涩/视疲劳",
+      "bodyPart": "头面部",
+      "keywords": [
+        "眼睛干",
+        "眼睛酸涩",
+        "用眼累",
+        "看屏幕眼胀",
+        "眉骨酸"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "BL2"
+        ],
+        "secondary": [
+          "EX-HN5"
+        ]
+      },
+      "rationale": "攒竹和太阳属于眉端、颞部的近部取穴示例，仅对应轻度眼周疲劳感。",
+      "selfCareTips": [
+        "看近一段时间后抬眼望远，并有意识地眨眼。",
+        "只轻触眉骨或颞部皮肤，避开眼球；眼红痛时停戴隐形眼镜。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "视力突然下降或眼前出现幕帘样遮挡。",
+        "眼红剧痛，伴看灯有彩虹圈、头痛或呕吐。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "nasal-congestion",
+      "title": "鼻塞/鼻炎不适",
+      "bodyPart": "头面部",
+      "keywords": [
+        "鼻子堵",
+        "鼻不通气",
+        "鼻塞",
+        "鼻子痒",
+        "老打喷嚏"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "LI20"
+        ],
+        "secondary": [
+          "GV24+"
+        ]
+      },
+      "rationale": "鼻翼旁迎香与眉间印堂体现鼻部症状的近部选穴思路。",
+      "selfCareTips": [
+        "避开已知过敏原和烟雾，可使用成品生理盐水喷鼻。",
+        "鼻出血、鼻部受伤或术后避免按揉鼻翼。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "伴舌或咽喉迅速肿胀、喘不上气。",
+        "发热伴眼周红肿、眼球活动疼痛或视力下降。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "sore-throat",
+      "title": "咽喉肿痛/声音嘶哑",
+      "bodyPart": "头面部",
+      "keywords": [
+        "喉咙痛",
+        "嗓子疼",
+        "声音哑",
+        "吞咽痛",
+        "嗓子肿"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "LU10"
+        ],
+        "secondary": [
+          "LU7"
+        ]
+      },
+      "rationale": "咽部不适可按肺经循行远取鱼际、列缺；声音嘶哑的病因须另行判断。",
+      "selfCareTips": [
+        "适量饮水、减少用声，避免耳语和烟雾刺激。",
+        "不按压喉结及颈前软组织。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "呼吸有尖锐响声、呼吸困难或唇色发紫。",
+        "无法吞咽口水并流涎，或咽颈部迅速肿胀。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "cough-chest-tightness",
+      "title": "咳嗽/胸闷气短",
+      "bodyPart": "胸腹部",
+      "keywords": [
+        "咳嗽",
+        "胸口闷",
+        "喘不上气",
+        "气短",
+        "干咳"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "LU7"
+        ],
+        "secondary": [
+          "LU5"
+        ]
+      },
+      "rationale": "列缺、尺泽属于咳嗽的肺经远取示例。新发胸闷或气短应先评估病因。",
+      "selfCareTips": [
+        "单纯轻咳可适量饮水并远离烟雾。",
+        "出现呼吸不适先停止活动；已确诊哮喘者遵照个人行动计划用药。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "突然或明显加重的气短，静坐也喘、不能说完整句子或唇色发紫。",
+        "胸闷伴持续胸痛、冷汗或晕厥。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "upper-abdominal-discomfort",
+      "title": "胃胀/消化不良/胃痛",
+      "bodyPart": "胸腹部",
+      "keywords": [
+        "胃胀",
+        "胃疼",
+        "吃完顶着",
+        "上腹胀",
+        "消化不好"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "ST36"
+        ],
+        "secondary": [
+          "PC6"
+        ]
+      },
+      "rationale": "足三里体现胃脘不适循足阳明经远取的思路；伴恶心时可参考内关。",
+      "selfCareTips": [
+        "轻度餐后饱胀可减少单餐食量并放慢进食速度。",
+        "持续或反复上腹痛应就诊，腹痛原因不明时避免用力揉腹。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "呕血、咖啡渣样呕吐物或柏油样黑便。",
+        "突发持续性剧烈上腹痛，或上腹不适伴胸闷冷汗。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "nausea-motion-sickness",
+      "title": "恶心/呕吐/晕车",
+      "bodyPart": "胸腹部",
+      "keywords": [
+        "想吐",
+        "反胃",
+        "晕车",
+        "坐车恶心",
+        "呕吐"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "PC6"
+        ],
+        "secondary": [
+          "ST36"
+        ]
+      },
+      "rationale": "恶心、呕吐属传统和胃降逆取穴的常见情形，可远取内关，配足三里。",
+      "selfCareTips": [
+        "晕车时看远处稳定目标，避免低头看屏幕。",
+        "呕吐后能吞咽时少量多次补液。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "呕血或呕吐物呈咖啡渣样。",
+        "反复呕吐无法饮水，同时尿量显著减少、站立晕厥或意识模糊。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "constipation",
+      "title": "便秘/腹胀",
+      "bodyPart": "胸腹部",
+      "keywords": [
+        "拉不出",
+        "大便干",
+        "排便费劲",
+        "肚子胀",
+        "排便少"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "ST25"
+        ],
+        "secondary": [
+          "ST36"
+        ]
+      },
+      "rationale": "天枢为大肠募穴，配足三里体现腹部近取与下肢远取相结合的思路。",
+      "selfCareTips": [
+        "无急性腹痛时规律活动，逐步增加膳食纤维。",
+        "孕期、腹部术后或腹痛原因不明时避免自行按腹。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "腹胀加重且停止排气排便，伴呕吐。",
+        "突发剧烈腹痛、腹壁僵硬或大量便血。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "low-back-pain",
+      "title": "腰部酸痛/久坐劳损",
+      "bodyPart": "腰背部",
+      "keywords": [
+        "腰酸",
+        "腰疼",
+        "坐久腰痛",
+        "后腰发紧",
+        "起身腰酸"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "BL23"
+        ],
+        "secondary": [
+          "BL40"
+        ]
+      },
+      "rationale": "肾俞为腰部近穴，委中体现足太阳经腰背症状的远部取穴思路。",
+      "selfCareTips": [
+        "无外伤的轻度酸痛可分段走动，逐步恢复日常活动。",
+        "避免敲打腰椎和深压膝后腘窝。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "腰痛伴新发尿潴留、大小便失控或会阴麻木。",
+        "下肢无力迅速加重，或明显外伤后腰痛不能站立。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "knee-weakness",
+      "title": "膝盖酸软/下肢乏力",
+      "bodyPart": "下肢部",
+      "keywords": [
+        "膝盖酸",
+        "腿发软",
+        "膝盖没劲",
+        "膝外侧酸",
+        "下楼膝酸"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "GB34"
+        ],
+        "secondary": [
+          "ST36"
+        ]
+      },
+      "rationale": "阳陵泉、足三里均在膝周，属膝部酸软的近部选穴示例；新发肌力下降需另查原因。",
+      "selfCareTips": [
+        "活动后轻度酸痛时暂减负荷，按耐受程度恢复走动。",
+        "膝关节红热肿胀或新近扭伤时避免按揉。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "膝关节突然红肿灼痛伴发热或无法负重。",
+        "突然单侧腿无力，或双腿无力迅速加重。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "calf-cramps",
+      "title": "小腿抽筋/酸胀",
+      "bodyPart": "下肢部",
+      "keywords": [
+        "腿抽筋",
+        "小腿肚酸",
+        "腿肚紧",
+        "半夜腿抽筋",
+        "小腿发胀"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "BL57"
+        ],
+        "secondary": [
+          "GB34"
+        ]
+      },
+      "rationale": "承山位于小腿后侧，体现转筋近取；阳陵泉为筋会，体现筋病选穴思路。",
+      "selfCareTips": [
+        "单纯短暂抽筋可缓慢勾起脚尖，牵伸到舒适范围。",
+        "单侧小腿新发肿痛、发热时停止按摩并尽快就医。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "新发单侧小腿明显肿痛发热，尤其在术后或长期卧床后。",
+        "腿肿痛伴突发气短、胸痛、咯血或晕厥，应呼叫急救。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "palpitations",
+      "title": "心悸/焦虑烦躁",
+      "bodyPart": "胸腹部",
+      "keywords": [
+        "心慌",
+        "心跳乱",
+        "心怦怦跳",
+        "焦虑烦躁",
+        "坐立不安"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "PC6"
+        ],
+        "secondary": [
+          "HT7"
+        ]
+      },
+      "rationale": "内关与神门体现心悸、不宁时的传统取穴思路。焦虑感与心律失常可同时出现。",
+      "selfCareTips": [
+        "发作时停止活动坐下，记录持续时间及伴随症状。",
+        "反复或首次不明原因心悸应就诊，减少咖啡因及能量饮料。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "心悸伴胸痛、明显气短、晕厥或近乎晕厥。",
+        "持续心跳很快或明显不规则，同时面色苍白、冷汗或意识模糊。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "menstrual-cramps",
+      "title": "痛经/经期小腹冷痛",
+      "bodyPart": "胸腹部",
+      "keywords": [
+        "痛经",
+        "姨妈痛",
+        "经期肚子疼",
+        "小腹冷痛",
+        "月经来肚子绞"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "SP6"
+        ],
+        "secondary": [
+          "CV4"
+        ]
+      },
+      "rationale": "三阴交为足三阴经交会穴，关元属下腹近部取穴；冷痛感本身不足以判定寒证。",
+      "selfCareTips": [
+        "熟悉的轻度经痛可用温热敷，注意防烫。",
+        "有怀孕可能或本次疼痛与平时不同时避免按腹及刺激三阴交，先评估病因。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "可能怀孕且出现单侧下腹痛、阴道出血或晕厥。",
+        "突发剧烈盆腔痛，或大量出血伴头晕、心慌。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "stiff-neck",
+      "title": "落枕/转头受限",
+      "bodyPart": "颈肩部",
+      "keywords": [
+        "落枕",
+        "睡醒脖子疼",
+        "转不了头",
+        "歪脖子疼",
+        "一扭头就痛"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "SI3"
+        ],
+        "secondary": [
+          "TE5"
+        ]
+      },
+      "rationale": "晨起颈项活动不利，可依疼痛偏后或偏侧分别参考后溪、外关，体现按经脉循行远取。",
+      "selfCareTips": [
+        "无外伤时在舒适范围内轻缓转头。",
+        "避免强拉、快速扳颈或让他人扭转复位。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "颈部僵硬伴发热、剧烈头痛或意识异常。",
+        "跌倒或碰撞后颈痛伴肢体麻木、无力。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "tinnitus",
+      "title": "耳鸣/耳周胀闷",
+      "bodyPart": "头面部",
+      "keywords": [
+        "耳朵响",
+        "耳朵嗡嗡",
+        "耳闷",
+        "耳朵堵",
+        "耳周发胀"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "TE17"
+        ],
+        "secondary": [
+          "TE5"
+        ]
+      },
+      "rationale": "耳后翳风配前臂外关，体现耳部症状的手少阳经近远配穴思路。",
+      "selfCareTips": [
+        "暂离强噪声，避免掏耳和深压耳后。",
+        "持续单侧耳鸣或随脉搏搏动的耳鸣应安排就诊。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "耳鸣或耳闷伴突然听力下降，当天紧急耳鼻喉科评估。",
+        "伴新发面瘫、言语不清、复视或无法站稳。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "toothache",
+      "title": "牙痛/口干上火",
+      "bodyPart": "头面部",
+      "keywords": [
+        "牙疼",
+        "牙龈肿痛",
+        "口干",
+        "上火牙痛",
+        "牙根疼"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "LI4"
+        ],
+        "secondary": [
+          "ST44"
+        ]
+      },
+      "rationale": "合谷与内庭体现牙痛循手足阳明经远取的思路。口干有多种原因，仅凭口干不能判为胃火。",
+      "selfCareTips": [
+        "牙痛或牙龈肿胀尽快看牙医，口干时可小口饮水。",
+        "避免把止痛药贴在牙龈上；孕期避免自行强刺激合谷。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "口底、面颈迅速肿胀，吞咽或呼吸困难。",
+        "牙源性肿痛伴高热、张口明显受限或肿胀蔓延至眼周。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "fatigue",
+      "title": "疲劳乏力/精神不振",
+      "bodyPart": "全身调理",
+      "keywords": [
+        "总觉得累",
+        "没精神",
+        "容易疲劳",
+        "浑身没劲",
+        "提不起劲"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "ST36"
+        ],
+        "secondary": [
+          "SP6"
+        ]
+      },
+      "rationale": "足三里、三阴交体现传统虚证从脾胃调理的思路；仅凭疲劳无法确定虚证。",
+      "selfCareTips": [
+        "保证规律睡眠和进餐；持续乏力、体重下降应就诊查因。",
+        "孕期避免自行强刺激三阴交。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "乏力突然伴一侧肢体抬不起来、口角歪斜或言语不清。",
+        "严重乏力伴黑便、晕厥、胸痛或静息时气短。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    },
+    {
+      "id": "shoulder-arm-discomfort",
+      "title": "肩背酸沉/上肢麻胀",
+      "bodyPart": "颈肩部",
+      "keywords": [
+        "肩背沉",
+        "肩胛酸",
+        "胳膊麻",
+        "手臂发胀",
+        "肩背发紧"
+      ],
+      "recommendedPointCodes": {
+        "primary": [
+          "SI11"
+        ],
+        "secondary": [
+          "SI3"
+        ]
+      },
+      "rationale": "肩胛区天宗配手部后溪，体现手太阳经近远配穴，仅供姿势相关的轻度酸沉参考。",
+      "selfCareTips": [
+        "改变压迫手臂的姿势，短暂休息后轻柔活动。",
+        "麻木持续、反复或握力下降应就诊，避免用力捶打麻木区域。",
+        "仅在轻度、病因明确时轻触舒缓；按压不能替代就医。出现警示症状立即就医。"
+      ],
+      "redFlags": [
+        "突然单侧手臂无力或麻木，特别是伴口角歪斜、言语不清。",
+        "肩臂背部不适伴胸闷、冷汗、恶心或呼吸困难。"
+      ],
+      "sources": [
+        "配穴原则参考：梁繁荣、王华主编《针灸学》，中国中医药出版社，ISBN 9787513268127。书目：https://jxjyxy.ynucm.edu.cn/info/1482/8671.htm",
+        "手法学背景：王金贵主编《推拿学》，中国中医药出版社。书目：https://jiaowuchu.tjutcm.edu.cn/info/2291/5208.htm 。两条书目仅核对教材身份，场景组合为按原则整理，未逐条核对教材原文或验证按压疗效。",
+        "一般急症警示参考：MedlinePlus，Recognizing medical emergencies，https://medlineplus.gov/ency/article/001927.htm 。该来源仅用于通用分诊原则。"
+      ]
+    }
+  ]
+}

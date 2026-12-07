@@ -1,0 +1,774 @@
+{
+  "researcher": "Astra 6.2",
+  "extraAcupoints": [
+    {
+      "code": "EX-UE5",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "大骨空",
+      "aliases": [
+        "大空",
+        "大空骨"
+      ],
+      "pinyin": "Dàgǔkōng",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "上肢部",
+      "primaryView": "back",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "拇指。2021版修订了定位，精确位置待核原条。",
+      "quickFindGuide": "先辨认拇指，暂不标点。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [
+        "眼疲劳"
+      ],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=11",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=4"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。国标引言明示定位修订，旧图的指间关节标点不可直接沿用。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-UE6",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "小骨空",
+      "aliases": [],
+      "pinyin": "Xiǎogǔkōng",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "上肢部",
+      "primaryView": "back",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "小指背侧，近侧指间关节区域。",
+      "quickFindGuide": "屈伸小指，辨认靠近手掌的指间关节。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [
+        "眼疲劳"
+      ],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=11"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-UE8",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "外劳宫",
+      "aliases": [
+        "落枕穴"
+      ],
+      "pinyin": "Wàiláogōng",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "上肢部",
+      "primaryView": "back",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "手背，第2、3掌骨间，掌指关节近侧。",
+      "quickFindGuide": "沿食指和中指之间向手腕方向辨认掌骨间隙。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [
+        "落枕"
+      ],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=11"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-UE7",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "腰痛点",
+      "aliases": [],
+      "pinyin": "Yāotòngdiǎn",
+      "meridianId": "EX",
+      "specialPointTags": [
+        "组穴"
+      ],
+      "bodyRegion": "上肢部",
+      "primaryView": "back",
+      "bilateral": true,
+      "isCluster": true,
+      "standardLocation": "手背第2、3掌骨间及第4、5掌骨间，约在腕背横纹与掌指关节之间的中点，每手两点。",
+      "quickFindGuide": "手背朝上，分别辨认食中指和环小指所对应的掌骨间隙。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [
+        "腰痛"
+      ],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=11"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-UE9",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "八邪",
+      "aliases": [],
+      "pinyin": "Bāxié",
+      "meridianId": "EX",
+      "specialPointTags": [
+        "组穴"
+      ],
+      "bodyRegion": "上肢部",
+      "primaryView": "back",
+      "bilateral": true,
+      "isCluster": true,
+      "standardLocation": "手背侧，各相邻手指指蹼缘近端，每手四处。",
+      "quickFindGuide": "轻握拳辨认四个指蹼。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=11"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-UE11",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "十宣",
+      "aliases": [],
+      "pinyin": "Shíxuān",
+      "meridianId": "EX",
+      "specialPointTags": [
+        "组穴"
+      ],
+      "bodyRegion": "上肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "isCluster": true,
+      "standardLocation": "双手十个指尖。",
+      "quickFindGuide": "伸手辨认每个指尖。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "有人倒地无反应，立即呼救、拨打120并请人取AED；若无正常呼吸或仅有濒死喘息，立即按调度员指导实施心肺复苏并尽快使用AED。勿因掐指、针刺或放血耽误急救。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=11"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "TRAD-MINGYAN",
+      "gbStandardCode": null,
+      "standardTier": "traditional_extra",
+      "altCodes": [],
+      "nameZh": "明眼",
+      "aliases": [],
+      "pinyin": "Míngyǎn",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "上肢部",
+      "primaryView": "back",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "管氏记载在拇指指间关节横纹尺侧端。",
+      "quickFindGuide": "辨认拇指指间关节，尺侧朝向同手小指。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [
+        "眼疲劳"
+      ],
+      "sources": [
+        "管遵惠《管氏针灸菁华拾珍》6.2「凤眼透明眼」，ISBN 9787558749551，https://dokumen.pub/9787558749551.html"
+      ],
+      "uncertainNotes": "管氏明确记载凤眼在桡侧、明眼在尺侧；相反配对的可靠原文及两穴最早具名古籍均未核得。不可从古文“内边”直接推定现代解剖侧别。国标完整名录仍待逐名交叉核对。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "TRAD-FENGYAN",
+      "gbStandardCode": null,
+      "standardTier": "traditional_extra",
+      "altCodes": [],
+      "nameZh": "凤眼",
+      "aliases": [],
+      "pinyin": "Fèngyǎn",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "上肢部",
+      "primaryView": "back",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "管氏记载在拇指指间关节横纹桡侧端。",
+      "quickFindGuide": "辨认拇指指间关节，桡侧背离同手小指。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [
+        "眼疲劳"
+      ],
+      "sources": [
+        "管遵惠《管氏针灸菁华拾珍》6.2「凤眼透明眼」，ISBN 9787558749551，https://dokumen.pub/9787558749551.html"
+      ],
+      "uncertainNotes": "管氏明确记载凤眼在桡侧、明眼在尺侧；相反配对的可靠原文及两穴最早具名古籍均未核得。不可从古文“内边”直接推定现代解剖侧别。国标完整名录仍待逐名交叉核对。《针灸孔穴及其疗法便览》的具名记载有二手线索，原版待核。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-HN4",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "鱼腰",
+      "aliases": [],
+      "pinyin": "Yúyāo",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "头面部",
+      "primaryView": "front",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "眉部，瞳孔直上、眉毛中央。",
+      "quickFindGuide": "平视前方，辨认瞳孔上方眉部。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "只可轻触眉部眶上缘，避免压迫眼球。突发眼痛或视力下降应及时就医。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [
+        "眼疲劳"
+      ],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=7"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-HN6",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "耳尖",
+      "aliases": [],
+      "pinyin": "Ěrjiān",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "头面部",
+      "primaryView": "front",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "耳廓向前对折时的上方尖端。",
+      "quickFindGuide": "轻轻将耳廓向前对折，辨认最高点。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "避免自行刺破耳廓放血。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=7"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-HN8",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "上迎香",
+      "aliases": [
+        "鼻通"
+      ],
+      "pinyin": "Shàngyíngxiāng",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "头面部",
+      "primaryView": "front",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "鼻翼软骨与鼻骨交界附近，鼻唇沟上端。",
+      "quickFindGuide": "沿鼻翼外侧向上辨认鼻旁的沟。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [
+        "鼻塞"
+      ],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=7"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-HN14",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "翳明",
+      "aliases": [],
+      "pinyin": "Yìmíng",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "颈肩部",
+      "primaryView": "back",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "耳后，翳风后方约1寸。",
+      "quickFindGuide": "先由专业人员确认耳后翳风位置。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "避免深压颈部及耳后。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=7"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "LOCAL-ANMIAN",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "安眠",
+      "aliases": [],
+      "pinyin": "Ānmián",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "颈肩部",
+      "primaryView": "back",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "常用定位为耳后翳风与风池连线中点，国标条文措辞待核。",
+      "quickFindGuide": "请专业人员先辨认两端的翳风、风池。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "避免深压颈部及耳后。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [
+        "失眠"
+      ],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=7",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=4"
+      ],
+      "uncertainNotes": "国标引言明列安眠为新增穴。LOCAL-ANMIAN为内部标识；本次未核得条文所列英文代码。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-B1",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "定喘",
+      "aliases": [],
+      "pinyin": "Dìngchuǎn",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "腰背部",
+      "primaryView": "back",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "第7颈椎棘突下缘水平，后正中线两侧各0.5寸。",
+      "quickFindGuide": "请专业人员确认颈胸交界的椎序。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "急性呼吸困难应及时急救，不能等待按穴起效。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=9"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-B2",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "夹脊",
+      "aliases": [
+        "华佗夹脊"
+      ],
+      "pinyin": "Jiājǐ",
+      "meridianId": "EX",
+      "specialPointTags": [
+        "组穴"
+      ],
+      "bodyRegion": "腰背部",
+      "primaryView": "back",
+      "bilateral": true,
+      "isCluster": true,
+      "standardLocation": "第1胸椎至第5腰椎，各棘突下缘水平旁开0.5寸，每侧17处。",
+      "quickFindGuide": "辨认脊柱两侧的纵向区域，逐节定位需确认椎序。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。",
+        "孕期腰骶部不自行深压，有出血、腹痛或宫缩时及时就医。"
+      ],
+      "pregnancyLevel": "caution",
+      "relatedScenarioIds": [
+        "腰痛"
+      ],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=9"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-B7",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "腰眼",
+      "aliases": [],
+      "pinyin": "Yāoyǎn",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "腰背部",
+      "primaryView": "back",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "第4腰椎棘突下缘水平，后正中线旁开约3.5寸。",
+      "quickFindGuide": "辨认腰背两侧凹陷，请专业人员确认椎序。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。",
+        "孕期腰骶部不自行深压，有出血、腹痛或宫缩时及时就医。"
+      ],
+      "pregnancyLevel": "caution",
+      "relatedScenarioIds": [
+        "腰痛"
+      ],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=9"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-B8",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "十七椎",
+      "aliases": [],
+      "pinyin": "Shíqīzhuī",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "腰背部",
+      "primaryView": "back",
+      "bilateral": false,
+      "isCluster": false,
+      "standardLocation": "后正中线上，第5腰椎棘突下方。",
+      "quickFindGuide": "辨认腰骶交界中线，精确椎序需专业确认。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。",
+        "孕期腰骶部不自行深压，有出血、腹痛或宫缩时及时就医。"
+      ],
+      "pregnancyLevel": "caution",
+      "relatedScenarioIds": [
+        "腰痛",
+        "痛经"
+      ],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=9"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。未查到可证明孕妇绝对禁按此穴的专门依据，caution为腰骶部保守处理。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-LE2",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "鹤顶",
+      "aliases": [],
+      "pinyin": "Hèdǐng",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "下肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "髌骨上缘中点上方的凹陷。",
+      "quickFindGuide": "屈膝辨认膝盖骨上缘中央。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [
+        "膝酸软"
+      ],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=12"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-LE5",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "膝眼",
+      "aliases": [],
+      "pinyin": "Xīyǎn",
+      "meridianId": "EX",
+      "specialPointTags": [
+        "组穴"
+      ],
+      "bodyRegion": "下肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "isCluster": true,
+      "standardLocation": "屈膝时髌韧带内外侧的两处凹陷。",
+      "quickFindGuide": "坐位屈膝，辨认髌骨下方韧带两旁。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [
+        "膝酸软"
+      ],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=12",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=24",
+        "https://yicangmed.com/acupoints/qi-xue/"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。EX-LE4通指内膝眼，属此组内侧成员；外侧对应胃经犊鼻ST35。两者均不作整组别码。国标索引已见内膝眼，整组条目待核。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-LE6",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "胆囊",
+      "aliases": [],
+      "pinyin": "Dǎnnáng",
+      "meridianId": "EX",
+      "specialPointTags": [],
+      "bodyRegion": "下肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "isCluster": false,
+      "standardLocation": "小腿外侧，阳陵泉下方约2寸。",
+      "quickFindGuide": "辨认膝外下方腓骨头，阳陵泉在其前下方。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=12"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    },
+    {
+      "code": "EX-LE10",
+      "gbStandardCode": null,
+      "standardTier": "gb_extra",
+      "altCodes": [],
+      "nameZh": "八风",
+      "aliases": [],
+      "pinyin": "Bāfēng",
+      "meridianId": "EX",
+      "specialPointTags": [
+        "组穴"
+      ],
+      "bodyRegion": "下肢部",
+      "primaryView": "front",
+      "bilateral": true,
+      "isCluster": true,
+      "standardLocation": "足背，相邻足趾趾蹼缘近端，每足四处。",
+      "quickFindGuide": "从足背辨认四个趾蹼。",
+      "indications": [],
+      "acupressure": {
+        "method": "未核得适用于公众的分穴按压方案。",
+        "postureAndSteps": "仅供体表辨认。",
+        "intensity": "未核实",
+        "duration": "未核实"
+      },
+      "cautions": [
+        "皮肤破损、红肿或局部急性损伤时避免按压。"
+      ],
+      "pregnancyLevel": "none",
+      "relatedScenarioIds": [],
+      "sources": [
+        "https://openstd.samr.gov.cn/bzgk/std/newGbInfo?hcno=D2AEF8AD07C0150E19859079579EF99F",
+        "https://zynj.shutcm.edu.cn/_upload/article/files/66/b4/b34a95604d04b0bf686251b2d317/72823dbe-8f55-4e2b-b98b-ff106160f598.pdf#page=12"
+      ],
+      "uncertainNotes": "任务提供的EX编号待与2021版第7章对应条文逐项核对。定位为复核线索。 未核得本穴自助按压的疗效、剂量及孕期专项证据；none表示未标记特定风险。场景仅供检索。"
+    }
+  ]
+}

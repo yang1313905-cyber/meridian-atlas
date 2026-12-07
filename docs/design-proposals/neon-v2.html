@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Neon 方案二 · 青绿玉牒 · 博物水墨立体风</title>
+<style>
+  :root {
+    --jade-deep: #173a37;
+    --jade-mid: #235953;
+    --jade-soft: rgba(35, 89, 83, 0.1);
+    --mist: #f7f6f0;
+    --ivory: #ffffff;
+    --gold: #b88a44;
+    --gold-soft: rgba(184, 138, 68, 0.14);
+    --vermilion: #c43c2d;
+    --vermilion-soft: rgba(196, 60, 45, 0.12);
+    --ink: #1b2422;
+    --ink-muted: #61706c;
+    --border: rgba(23, 58, 55, 0.13);
+    --serif: 'Songti SC', 'STSong', 'Noto Serif SC', Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--sans);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  .shell {
+    background: var(--mist);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    overflow: hidden;
+  }
+  /* 《千里江山图》青绿玉牒顶栏 */
+  .hero-ribbon {
+    background: linear-gradient(125deg, #143330 0%, #1f4d47 62%, #2b6258 100%);
+    color: #f4efe3;
+    padding: 14px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    position: relative;
+  }
+  .hero-ribbon::after {
+    content: '';
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #d5af6b, transparent);
+  }
+  .ribbon-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .jade-emblem {
+    width: 34px;
+    height: 34px;
+    border-radius: 999px;
+    border: 1.5px solid rgba(213, 175, 107, 0.72);
+    background: rgba(255, 255, 255, 0.08);
+    display: grid;
+    place-items: center;
+    font-family: var(--serif);
+    font-size: 16px;
+    color: #f1d39a;
+  }
+  .ribbon-title h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 17px;
+    letter-spacing: 0.1em;
+    font-weight: 700;
+  }
+  .ribbon-title span {
+    font-size: 11px;
+    color: rgba(244, 239, 227, 0.75);
+  }
+  .compact-filter {
+    padding: 5px 12px;
+    border-radius: 999px;
+    border: 1px solid rgba(213, 175, 107, 0.45);
+    background: rgba(255, 255, 255, 0.09);
+    color: #f4efe3;
+    font-size: 12px;
+    cursor: pointer;
+  }
+  .body-area {
+    padding: 16px;
+  }
+  .tier-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+  }
+  .pill-gb {
+    background: var(--jade-soft);
+    color: var(--jade-mid);
+    border: 1px solid rgba(35, 89, 83, 0.28);
+  }
+  .pill-trad {
+    background: var(--gold-soft);
+    color: #8c6322;
+    border: 1px solid rgba(184, 138, 68, 0.42);
+  }
+  .pill-meridian {
+    background: var(--vermilion-soft);
+    color: var(--vermilion);
+    border: 1px solid rgba(196, 60, 45, 0.3);
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+  }
+  @media (max-width: 600px) {
+    .cards { grid-template-columns: 1fr; }
+  }
+  .museum-card {
+    background: var(--ivory);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 13px;
+    box-shadow: 0 8px 22px rgba(23, 58, 55, 0.05);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .card-top h2 {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 18px;
+    color: var(--jade-deep);
+    letter-spacing: 0.04em;
+  }
+  .code-chip {
+    font-family: ui-monospace, monospace;
+    font-size: 11px;
+    padding: 2px 7px;
+    border-radius: 999px;
+    background: var(--jade-soft);
+    color: var(--jade-mid);
+    font-weight: 700;
+  }
+  .stage-box {
+    border-radius: 11px;
+    overflow: hidden;
+    background: linear-gradient(160deg, #eef3ef 0%, #f8f5ec 56%, #ebe7da 100%);
+    border: 1px solid rgba(35, 89, 83, 0.14);
+    padding: 6px;
+  }
+  .stage-box svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .seg-bar {
+    display: flex;
+    padding: 3px;
+    border-radius: 9px;
+    background: #eef2ef;
+    gap: 3px;
+  }
+  .seg-btn {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 5px 6px;
+    border-radius: 7px;
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--ink-muted);
+    cursor: pointer;
+    transition: all 0.16s ease;
+  }
+  .seg-btn.active {
+    background: var(--jade-deep);
+    color: #f6efe0;
+    box-shadow: 0 2px 6px rgba(23, 58, 55, 0.22);
+  }
+  .note-strip {
+    margin: 0;
+    font-size: 12px;
+    color: var(--ink-muted);
+    padding: 8px 10px;
+    border-radius: 9px;
+    background: #f5f7f5;
+  }
+  .qi-pad {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 9px 12px;
+    border-radius: 10px;
+    background: linear-gradient(120deg, rgba(23, 58, 55, 0.06), rgba(184, 138, 68, 0.1));
+    border: 1px solid rgba(35, 89, 83, 0.22);
+    cursor: pointer;
+    transition: transform 0.12s ease;
+  }
+  .qi-pad:active { transform: scale(0.98); }
+  .qi-orb {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #e46354, #a92d20);
+    box-shadow: 0 0 0 4px rgba(196, 60, 45, 0.16);
+    flex-shrink: 0;
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.7s ease;
+  }
+  .qi-pad.active .qi-orb {
+    transform: scale(1.24);
+    box-shadow: 0 0 0 10px rgba(35, 89, 83, 0.18);
+  }
+  .qi-meta {
+    flex: 1;
+    font-size: 12px;
+    color: var(--ink-muted);
+  }
+  .qi-meta strong { color: var(--jade-deep); display: block; }
+  @keyframes halo {
+    0%, 100% { opacity: 0.75; transform: scale(0.9); }
+    50% { opacity: 0.2; transform: scale(1.42); }
+  }
+  .halo {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: halo 2.4s ease-in-out infinite;
+  }
+</style>
+</head>
+<body>
+<div class="shell">
+  <div class="hero-ribbon">
+    <div class="ribbon-title">
+      <div class="jade-emblem">脉</div>
+      <div>
+        <h1>经络图志 · Neon 方案二</h1>
+        <span>青绿玉牒 · 博物水墨立体设色风</span>
+      </div>
+    </div>
+    <button class="compact-filter" type="button">经络筛选 · 全部 71 穴 ▾</button>
+  </div>
+
+  <div class="body-area">
+    <div class="tier-row">
+      <span class="pill pill-meridian">● 十四正经 · GB/T 12346-2021</span>
+      <span class="pill pill-gb">◆ 国标奇穴 · GB/T 40997-2021</span>
+      <span class="pill pill-trad">◇ 传统古籍奇穴 · 典籍考据</span>
+    </div>
+
+    <div class="cards">
+      <!-- Card 1: 足三里 -->
+      <article class="museum-card">
+        <div class="card-top">
+          <h2>足三里</h2>
+          <span class="code-chip">ST36 · 胃经合穴</span>
+        </div>
+
+        <div class="stage-box">
+          <svg viewBox="0 0 320 212" role="img" aria-label="足三里青绿博物立体取穴图">
+            <defs>
+              <linearGradient id="legJade" x1="0" y1="0" x2="1" y2="0.2">
+                <stop offset="0%" stop-color="#dfcfba"/>
+                <stop offset="45%" stop-color="#f5ece0"/>
+                <stop offset="85%" stop-color="#e3d3be"/>
+                <stop offset="100%" stop-color="#cbb89f"/>
+              </linearGradient>
+              <linearGradient id="handTranslucent" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.88"/>
+                <stop offset="100%" stop-color="#d7e4df" stop-opacity="0.78"/>
+              </linearGradient>
+              <linearGradient id="meridianFlow" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#235953" stop-opacity="0.15"/>
+                <stop offset="50%" stop-color="#235953" stop-opacity="0.75"/>
+                <stop offset="100%" stop-color="#235953" stop-opacity="0.15"/>
+              </linearGradient>
+              <filter id="softDrop" x="-15%" y="-15%" width="130%" height="130%">
+                <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#173a37" flood-opacity="0.14"/>
+              </filter>
+            </defs>
+            <!-- 淡青山水气韵弧线 -->
+            <path d="M 10 185 Q 90 155 170 178 T 310 165 V 206 H 10 Z" fill="rgba(35,89,83,0.06)"/>
+
+            <!-- 立体塑形小腿 -->
+            <path d="M 122 14 C 118 48 113 78 112 106 C 110 140 116 172 124 200 L 204 200 C 210 164 214 132 211 96 C 208 64 202 38 198 14 Z"
+                  fill="url(#legJade)" stroke="#4c5d58" stroke-width="1.4"/>
+            <!-- 髌骨与韧带柔光 -->
+            <ellipse cx="163" cy="46" rx="27" ry="21" fill="rgba(255,252,245,0.72)" stroke="#5b6e68" stroke-width="1.2"/>
+            <path d="M 163 67 L 163 196" stroke="#6d7e78" stroke-width="1.1" stroke-dasharray="3 3" opacity="0.6"/>
+            <!-- 胃经青绿循行微光流线 -->
+            <path d="M 136 68 C 139 94 140 116 141 136 C 141 160 142 180 144 198"
+                  fill="none" stroke="url(#meridianFlow)" stroke-width="3.2" stroke-linecap="round"/>
+
+            <!-- 外膝眼标注 -->
+            <circle cx="136" cy="68" r="4" fill="#235953" opacity="0.45"/>
+            <path d="M 104 68 L 130 68" stroke="#235953" stroke-width="0.9" opacity="0.7"/>
+            <text x="100" y="71" text-anchor="end" font-size="10.5" fill="#235953" font-weight="700">外膝眼</text>
+
+            <!-- 玉感半透明四横指参考手（自然弧度指尖+拇指，透视下方经络与骨骼） -->
+            <g transform="translate(154, 100)" filter="url(#softDrop)">
+              <path d="M 40 -22 C 52 -32 68 -36 84 -32 C 98 -28 112 -20 126 -14 L 126 26 C 98 30 66 30 40 24 Z"
+                    fill="url(#handTranslucent)" stroke="#235953" stroke-width="1.25"/>
+              <path d="M 42 -21 L -15 -20 C -24 -20 -26 -16 -26 -14.5 C -26 -12 -23 -9.5 -15 -9.5 L 42 -9.5 Z"
+                    fill="url(#handTranslucent)" stroke="#235953" stroke-width="1.2"/>
+              <path d="M 42 -9 L -20 -8.5 C -29 -8.5 -31 -4.8 -31 -3.3 C -31 -0.8 -28 2 -20 2 L 42 2 Z"
+                    fill="url(#handTranslucent)" stroke="#235953" stroke-width="1.2"/>
+              <path d="M 42 2.5 L -17 3 C -26 3 -28 6.5 -28 8 C -28 10.5 -25 13 -17 13 L 42 13 Z"
+                    fill="url(#handTranslucent)" stroke="#235953" stroke-width="1.2"/>
+              <path d="M 42 13.5 L -9 14 C -18 14 -20 17 -20 18.8 C -20 21 -17 23.5 -9 23.5 L 42 23.5 Z"
+                    fill="url(#handTranslucent)" stroke="#235953" stroke-width="1.2"/>
+            </g>
+
+            <!-- 鎏金骨度寸尺 -->
+            <path d="M 108 79 H 101 V 125 H 108" fill="none" stroke="#b88a44" stroke-width="1.6"/>
+            <text x="95" y="106" text-anchor="end" font-size="10.5" font-weight="700" fill="#9a702c">四指 3 寸</text>
+
+            <!-- 足三里朱砂微光点 -->
+            <circle cx="141" cy="136" r="14" fill="rgba(196,60,45,0.16)" stroke="#c43c2d" stroke-width="1.3" class="halo"/>
+            <circle cx="141" cy="136" r="5.5" fill="#c43c2d" stroke="#ffffff" stroke-width="2"/>
+            <rect x="74" y="145" width="56" height="20" rx="10" fill="#173a37"/>
+            <text x="102" y="159" text-anchor="middle" font-size="11" font-weight="700" fill="#f4efe3" font-family="var(--serif)">足三里</text>
+          </svg>
+        </div>
+
+        <p class="note-strip">半透明玉感四指参考手可同时透视下方胃经循行与胫骨前缘，精准落点外膝眼下 3 寸。</p>
+
+        <button class="qi-pad" type="button" onclick="toggleQi(this)">
+          <span class="qi-orb"></span>
+          <span class="qi-meta">
+            <strong>气韵按揉跟练 · 点此开启</strong>
+            <span>呼气缓按 3 秒 → 吸气轻抬 2 秒</span>
+          </span>
+        </button>
+      </article>
+
+      <!-- Card 2: 拇指护眼三奇穴 -->
+      <article class="museum-card">
+        <div class="card-top">
+          <h2 id="v2Name">大骨空</h2>
+          <span class="pill pill-gb" id="v2Tier">◆ 国标奇穴 EX-UE5</span>
+        </div>
+
+        <div class="seg-bar">
+          <button class="seg-btn active" type="button" onclick="switchV2('dgk', this)">大骨空 · 国标</button>
+          <button class="seg-btn" type="button" onclick="switchV2('my', this)">明眼 · 古籍</button>
+          <button class="seg-btn" type="button" onclick="switchV2('fy', this)">凤眼 · 古籍</button>
+        </div>
+
+        <div class="stage-box">
+          <svg viewBox="0 0 320 198" role="img" aria-label="拇指三明穴青绿立体示意图">
+            <defs>
+              <linearGradient id="thumb3d" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#d8c6ae"/>
+                <stop offset="44%" stop-color="#f7efe3"/>
+                <stop offset="84%" stop-color="#e3d2bc"/>
+                <stop offset="100%" stop-color="#cbb79d"/>
+              </linearGradient>
+            </defs>
+            <!-- 拇指柔和立体轮廓 -->
+            <path d="M 118 186 L 120 108 C 120 66 128 32 156 26 C 184 32 192 66 192 108 L 196 186 Z"
+                  fill="url(#thumb3d)" stroke="#4c5d58" stroke-width="1.4"/>
+            <!-- 指甲光泽 -->
+            <path d="M 135 55 C 136 37 145 32 156 32 C 167 32 176 37 177 55 C 176 66 168 70 156 70 C 144 70 136 66 135 55 Z"
+                  fill="rgba(255,253,249,0.88)" stroke="#7b8782" stroke-width="1.15"/>
+            <!-- 关节横纹与青绿连接弧 -->
+            <path d="M 124 110 Q 156 104 188 110" fill="none" stroke="#235953" stroke-width="1.6" opacity="0.65"/>
+            <path d="M 129 116 Q 156 112 183 116" fill="none" stroke="#6d7e78" stroke-width="1" opacity="0.5"/>
+
+            <!-- 半透明玉感对侧拇食指轻捏揉手势 -->
+            <g transform="translate(234, 118)" filter="url(#softDrop)">
+              <path d="M 26 -24 C 44 -20 56 -8 58 14 L 58 46 L 14 46 C 10 34 10 22 14 14 Z"
+                    fill="url(#handTranslucent)" stroke="#235953" stroke-width="1.2"/>
+              <path d="M 18 14 L -24 16 C -33 16 -35 24 -25 26 L 20 28 Z"
+                    fill="url(#handTranslucent)" stroke="#235953" stroke-width="1.15"/>
+              <path d="M -32 -10 C -14 -17 12 -18 32 -12 C 42 -8 42 4 30 8 C 12 12 -14 8 -32 2 C -41 -1 -41 -7 -32 -10 Z"
+                    fill="url(#handTranslucent)" stroke="#235953" stroke-width="1.25"/>
+            </g>
+            <text x="244" y="176" text-anchor="middle" font-size="10" fill="#235953" font-weight="600">拇食指轻捏揉</text>
+
+            <!-- 明眼 -->
+            <g style="cursor:pointer" onclick="switchV2('my', document.querySelectorAll('.seg-btn')[1])">
+              <circle id="v2-my" cx="124" cy="111" r="11" fill="rgba(184,138,68,0.22)" stroke="#b88a44" stroke-width="1.3" opacity="0"/>
+              <circle cx="124" cy="111" r="4.5" fill="#b88a44" stroke="#fff" stroke-width="1.6"/>
+              <text x="111" y="115" text-anchor="end" font-size="11" font-weight="700" fill="#8c6322">明眼 ◇</text>
+            </g>
+            <!-- 大骨空 -->
+            <g style="cursor:pointer" onclick="switchV2('dgk', document.querySelectorAll('.seg-btn')[0])">
+              <circle id="v2-dgk" cx="156" cy="109" r="12" fill="rgba(196,60,45,0.2)" stroke="#c43c2d" stroke-width="1.4" class="halo"/>
+              <circle cx="156" cy="109" r="5.3" fill="#c43c2d" stroke="#fff" stroke-width="1.8"/>
+              <text x="156" y="92" text-anchor="middle" font-size="11.5" font-weight="800" fill="#173a37">大骨空 ◆</text>
+            </g>
+            <!-- 凤眼 -->
+            <g style="cursor:pointer" onclick="switchV2('fy', document.querySelectorAll('.seg-btn')[2])">
+              <circle id="v2-fy" cx="188" cy="111" r="11" fill="rgba(184,138,68,0.22)" stroke="#b88a44" stroke-width="1.3" opacity="0"/>
+              <circle cx="188" cy="111" r="4.5" fill="#b88a44" stroke="#fff" stroke-width="1.6"/>
+              <text x="196" y="92" font-size="11" font-weight="700" fill="#8c6322">◇ 凤眼</text>
+            </g>
+          </svg>
+        </div>
+
+        <p class="note-strip" id="v2Note">◆ 实心青绿标明国标奇穴（GB/T 40997-2021 EX-UE5），◇ 鎏金空心标明古籍传统奇穴，一眼分清权威层级。</p>
+      </article>
+    </div>
+  </div>
+</div>
+
+<script>
+const V2 = {
+  dgk: { name: '大骨空', tier: '◆ 国标奇穴 EX-UE5', cls: 'pill pill-gb', note: '◆ 实心青绿标明国标奇穴（GB/T 40997-2021 EX-UE5），位于拇指背面指间关节中点，缓解视疲劳常用。' },
+  my: { name: '明眼', tier: '◇ 古籍奇穴 · 非国标码', cls: 'pill pill-trad', note: '◇ 鎏金标识区分古籍传统奇穴：位于拇指指间关节横纹赤白肉际一侧，双源考据保留文献左右侧差异说明。' },
+  fy: { name: '凤眼', tier: '◇ 古籍奇穴 · 非国标码', cls: 'pill pill-trad', note: '◇ 鎏金标识区分古籍传统奇穴：与明眼相对位于关节横纹另一侧赤白肉际，与大骨空联动轻揉护眼。' }
+};
+function switchV2(k, btn) {
+  const d = V2[k];
+  document.getElementById('v2Name').textContent = d.name;
+  const t = document.getElementById('v2Tier');
+  t.textContent = d.tier; t.className = d.cls;
+  document.getElementById('v2Note').textContent = d.note;
+  document.querySelectorAll('.seg-btn').forEach(b => b.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  ['dgk', 'my', 'fy'].forEach(x => {
+    const el = document.getElementById('v2-' + x);
+    el.style.opacity = x === k ? '1' : '0';
+    if (x === k) el.classList.add('halo'); else el.classList.remove('halo');
+  });
+}
+function toggleQi(el) {
+  el.classList.toggle('active');
+  const on = el.classList.contains('active');
+  el.querySelector('strong').textContent = on ? '呼气缓按中 · 感受酸胀气韵' : '气韵按揉跟练 · 点此开启';
+}
+</script>
+</body>
+</html>

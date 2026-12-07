@@ -1,0 +1,518 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Neon 方案一 · 宋版医典 · 绢本朱砂工笔风</title>
+<style>
+  :root {
+    --paper: #f6efe1;
+    --card: #fbf7ee;
+    --card-inner: #f3ead8;
+    --ink: #241d16;
+    --ink-soft: #594b3d;
+    --ink-muted: #8a7b69;
+    --cinnabar: #a62c22;
+    --cinnabar-soft: rgba(166, 44, 34, 0.1);
+    --celadon: #1f635b;
+    --celadon-soft: rgba(31, 99, 91, 0.1);
+    --ochre: #9c6621;
+    --ochre-soft: rgba(156, 102, 33, 0.11);
+    --line: rgba(84, 65, 45, 0.22);
+    --serif: 'Songti SC', 'STSong', 'Noto Serif SC', Georgia, serif;
+    --sans: -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Hiragino Sans GB', sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--sans);
+    color: var(--ink);
+    line-height: 1.55;
+  }
+  .board {
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 16px;
+    position: relative;
+    overflow: hidden;
+  }
+  /* 宋版雕版双线内栏 */
+  .board::before {
+    content: '';
+    position: absolute;
+    inset: 6px;
+    border: 1px solid rgba(156, 102, 33, 0.28);
+    border-radius: 8px;
+    pointer-events: none;
+  }
+  .top-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 12px;
+    border-bottom: 1px dashed var(--line);
+    margin-bottom: 14px;
+    position: relative;
+    z-index: 1;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .seal {
+    width: 34px;
+    height: 34px;
+    background: var(--cinnabar);
+    color: #fbf7ee;
+    border-radius: 4px;
+    font-family: var(--serif);
+    font-weight: 800;
+    font-size: 18px;
+    display: grid;
+    place-items: center;
+    box-shadow: inset 0 0 0 2px rgba(251, 247, 238, 0.32);
+    transform: rotate(-3deg);
+  }
+  .brand h1 {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 17px;
+    letter-spacing: 0.1em;
+  }
+  .brand span {
+    font-size: 11px;
+    color: var(--ink-muted);
+    letter-spacing: 0.05em;
+  }
+  .folded-filter {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 11px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    font-size: 12px;
+    color: var(--ink-soft);
+    cursor: pointer;
+  }
+  .folded-filter b { color: var(--cinnabar); font-weight: 700; }
+  .tier-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 12px;
+    position: relative;
+    z-index: 1;
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 2px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+  }
+  .badge-meridian {
+    background: var(--cinnabar-soft);
+    color: var(--cinnabar);
+    border: 1px solid rgba(166, 44, 34, 0.3);
+  }
+  .badge-gb {
+    background: var(--celadon-soft);
+    color: var(--celadon);
+    border: 1px solid rgba(31, 99, 91, 0.32);
+  }
+  .badge-trad {
+    background: var(--ochre-soft);
+    color: var(--ochre);
+    border: 1px solid rgba(156, 102, 33, 0.35);
+    border-style: dashed;
+  }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    position: relative;
+    z-index: 1;
+  }
+  @media (max-width: 600px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+  .plate {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+  .plate-head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 8px;
+  }
+  .plate-title {
+    margin: 0;
+    font-family: var(--serif);
+    font-size: 17px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+  }
+  .plate-sub {
+    font-size: 11.5px;
+    color: var(--ink-muted);
+    margin-top: 2px;
+  }
+  .vert-stamp {
+    writing-mode: vertical-rl;
+    font-family: var(--serif);
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--cinnabar);
+    border: 1.4px solid var(--cinnabar);
+    padding: 3px 2px;
+    border-radius: 3px;
+    line-height: 1;
+    letter-spacing: 0.08em;
+    opacity: 0.88;
+  }
+  .art-frame {
+    background: radial-gradient(circle at 50% 42%, #faf3e4, #efe3cc);
+    border: 1px solid rgba(156, 102, 33, 0.25);
+    border-radius: 6px;
+    padding: 6px;
+    position: relative;
+  }
+  .art-frame svg {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+  .thumb-tabs {
+    display: flex;
+    gap: 6px;
+  }
+  .thumb-tab {
+    flex: 1;
+    padding: 5px 6px;
+    border-radius: 5px;
+    border: 1px solid var(--line);
+    background: var(--card-inner);
+    font-size: 11.5px;
+    font-weight: 700;
+    color: var(--ink-soft);
+    cursor: pointer;
+    transition: all 0.16s ease;
+    text-align: center;
+  }
+  .thumb-tab.active {
+    background: var(--cinnabar);
+    color: #fbf7ee;
+    border-color: var(--cinnabar);
+  }
+  .caption {
+    font-size: 12px;
+    color: var(--ink-soft);
+    margin: 0;
+    padding: 7px 9px;
+    background: var(--card-inner);
+    border-left: 2.5px solid var(--cinnabar);
+    border-radius: 0 5px 5px 0;
+  }
+  .rhythm-bar {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 10px;
+    border-radius: 6px;
+    border: 1px solid rgba(166, 44, 34, 0.28);
+    background: #fdfaf2;
+    cursor: pointer;
+    transition: transform 0.12s ease, background 0.2s ease;
+  }
+  .rhythm-bar:active { transform: scale(0.98); }
+  .rhythm-dot {
+    width: 26px;
+    height: 26px;
+    border-radius: 50%;
+    background: var(--cinnabar);
+    color: #fbf7ee;
+    font-family: var(--serif);
+    font-size: 13px;
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    transition: transform 0.6s ease, box-shadow 0.6s ease;
+  }
+  .rhythm-bar.pressing .rhythm-dot {
+    transform: scale(1.22);
+    box-shadow: 0 0 0 7px rgba(166, 44, 34, 0.18);
+  }
+  .rhythm-text {
+    font-size: 12px;
+    color: var(--ink-soft);
+  }
+  .rhythm-text strong { color: var(--ink); display: block; font-size: 12.5px; }
+  @keyframes pulseRing {
+    0%, 100% { opacity: 0.72; transform: scale(0.92); }
+    50% { opacity: 0.18; transform: scale(1.38); }
+  }
+  .pulse {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: pulseRing 2.2s ease-in-out infinite;
+  }
+</style>
+</head>
+<body>
+<div class="board">
+  <div class="top-bar">
+    <div class="brand">
+      <div class="seal">经</div>
+      <div>
+        <h1>经络图志 · Neon 方案一</h1>
+        <span>宋版医典 · 绢本朱砂工笔线描风</span>
+      </div>
+    </div>
+    <button class="folded-filter" type="button" onclick="this.classList.toggle('open')">
+      <span>经络筛选</span> <b>全部 71 穴 ▾</b>
+    </button>
+  </div>
+
+  <div class="tier-legend">
+    <span class="badge badge-meridian">十四正经 · GB/T 12346-2021</span>
+    <span class="badge badge-gb">国标奇穴 · GB/T 40997-2021</span>
+    <span class="badge badge-trad">古籍传统奇穴 · 典籍考据（非国标码）</span>
+  </div>
+
+  <div class="grid">
+    <!-- Plate 1: 足三里 ST36 -->
+    <article class="plate">
+      <div class="plate-head">
+        <div>
+          <h2 class="plate-title">足三里 <small style="font-size:12px;color:var(--celadon);font-family:monospace">ST36</small></h2>
+          <div class="plate-sub">足阳明胃经 · 膝下四横指（3 寸）工笔比量</div>
+        </div>
+        <div class="vert-stamp">胃合</div>
+      </div>
+
+      <div class="art-frame">
+        <svg viewBox="0 0 320 215" role="img" aria-label="足三里工笔取穴与四横指比量图">
+          <defs>
+            <linearGradient id="skinLeg1" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#e8d8be"/>
+              <stop offset="48%" stop-color="#f5ead6"/>
+              <stop offset="100%" stop-color="#e3cfb0"/>
+            </linearGradient>
+            <linearGradient id="handGrad1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#faefdc"/>
+              <stop offset="100%" stop-color="#e4cca8"/>
+            </linearGradient>
+            <radialGradient id="boneShade1" cx="50%" cy="45%" r="55%">
+              <stop offset="0%" stop-color="#fff8eb" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#d8c3a2" stop-opacity="0.35"/>
+            </radialGradient>
+          </defs>
+          <!-- 细刻线背景网格（宋版书页暗格） -->
+          <path d="M 14 14 H 306 V 201 H 14 Z" fill="none" stroke="rgba(156,102,33,0.22)" stroke-width="1"/>
+          <!-- 小腿前外侧工笔轮廓 -->
+          <path d="M 124 16 C 122 46 116 74 114 102 C 110 134 114 168 122 200 L 204 200 C 208 164 212 132 210 98 C 208 68 202 42 198 16 Z"
+                fill="url(#skinLeg1)" stroke="#5b4938" stroke-width="1.6"/>
+          <!-- 髌骨（膝盖骨）立体晕染与轮廓 -->
+          <ellipse cx="164" cy="48" rx="28" ry="22" fill="url(#boneShade1)" stroke="#5b4938" stroke-width="1.4"/>
+          <path d="M 146 58 Q 164 72 182 58" fill="none" stroke="#806953" stroke-width="1.1"/>
+          <!-- 外膝眼（犊鼻凹陷） -->
+          <circle cx="136" cy="70" r="4.5" fill="rgba(91,73,56,0.16)" stroke="#6d5742" stroke-width="1.1" stroke-dasharray="2 1.5"/>
+          <text x="104" y="73" text-anchor="end" font-size="10.5" fill="#594b3d" font-family="var(--serif)">外膝眼</text>
+          <path d="M 108 70 L 130 70" stroke="#7d6752" stroke-width="0.9"/>
+          <!-- 腓骨小头与胫骨前嵴工笔虚线 -->
+          <ellipse cx="123" cy="96" rx="6" ry="8" fill="rgba(255,248,235,0.6)" stroke="#7c6650" stroke-width="1"/>
+          <path d="M 164 74 C 166 116 165 158 163 198" fill="none" stroke="#6c5844" stroke-width="1.2" stroke-dasharray="4 3"/>
+          <text x="172" y="188" font-size="10" fill="#7d6f5f" font-family="var(--serif)">胫骨前嵴</text>
+
+          <!-- 逼真手部：四横指（3寸）带自然拇指与指节曲线 -->
+          <g transform="translate(154, 102)">
+            <!-- 上方微曲拇指与手背轮廓 -->
+            <path d="M 40 -23 C 52 -33 68 -38 84 -34 C 98 -30 112 -22 128 -16 L 128 28 C 102 32 68 32 40 26 Z"
+                  fill="url(#handGrad1)" stroke="#6b442b" stroke-width="1.45"/>
+            <path d="M 46 -22 Q 66 -28 84 -24" fill="none" stroke="#8c5c3d" stroke-width="0.9" opacity="0.55"/>
+            <!-- 食指（微弧自然指尖） -->
+            <path d="M 42 -22 L -16 -21 C -25 -21 -27 -17 -27 -15.5 C -27 -13 -24 -10.5 -16 -10.5 L 42 -10.5 Z"
+                  fill="url(#handGrad1)" stroke="#6b442b" stroke-width="1.35"/>
+            <path d="M -21 -18.5 Q -15 -16 -21 -13 M 2 -20 V -11.5 M 22 -20 V -11.5" fill="none" stroke="#8c5c3d" stroke-width="0.85" opacity="0.6"/>
+            <!-- 中指 -->
+            <path d="M 42 -10 L -21 -9.5 C -30 -9.5 -32 -5.5 -32 -4 C -32 -1.5 -29 1.5 -21 1.5 L 42 1.5 Z"
+                  fill="url(#handGrad1)" stroke="#6b442b" stroke-width="1.35"/>
+            <path d="M -26 -6.5 Q -20 -4 -26 -1 M 0 -8.5 V 0.5 M 22 -8.5 V 0.5" fill="none" stroke="#8c5c3d" stroke-width="0.85" opacity="0.6"/>
+            <!-- 无名指 -->
+            <path d="M 42 2 L -18 2.5 C -27 2.5 -29 6 -29 7.8 C -29 10.2 -26 13 -18 13 L 42 13 Z"
+                  fill="url(#handGrad1)" stroke="#6b442b" stroke-width="1.35"/>
+            <path d="M -23 5.5 Q -17 8 -23 10.5 M 2 3.5 V 12 M 22 3.5 V 12" fill="none" stroke="#8c5c3d" stroke-width="0.85" opacity="0.6"/>
+            <!-- 小指 -->
+            <path d="M 42 13.5 L -10 14 C -19 14 -21 17.5 -21 19 C -21 21.5 -18 24 -10 24 L 42 24 Z"
+                  fill="url(#handGrad1)" stroke="#6b442b" stroke-width="1.35"/>
+            <path d="M -15 16.5 Q -10 19 -15 21.5 M 8 15 V 23" fill="none" stroke="#8c5c3d" stroke-width="0.85" opacity="0.6"/>
+          </g>
+
+          <!-- 同身寸标尺括号：四横指 = 3 寸 -->
+          <path d="M 108 81 H 100 V 126 H 108" fill="none" stroke="#1f635b" stroke-width="1.5"/>
+          <text x="94" y="101" text-anchor="end" font-size="10.5" font-weight="700" fill="#1f635b" font-family="var(--serif)">四横指</text>
+          <text x="94" y="115" text-anchor="end" font-size="10" fill="#1f635b" font-family="var(--serif)">= 3 寸</text>
+
+          <!-- 胫骨外一横指标注 -->
+          <path d="M 146 136 H 164 M 164 136 L 214 148" stroke="#9c6621" stroke-width="1" stroke-dasharray="2 2"/>
+          <text x="218" y="152" font-size="10" font-weight="600" fill="#9c6621" font-family="var(--serif)">胫骨外一横指</text>
+
+          <!-- 足三里朱砂穴点 -->
+          <circle cx="141" cy="136" r="13" fill="rgba(166,44,34,0.14)" stroke="#a62c22" stroke-width="1.2" class="pulse"/>
+          <circle cx="141" cy="136" r="5.5" fill="#a62c22" stroke="#fbf7ee" stroke-width="1.8"/>
+          <text x="128" y="156" text-anchor="end" font-size="12" font-weight="800" fill="#a62c22" font-family="var(--serif)">足三里</text>
+        </svg>
+      </div>
+
+      <p class="caption">坐位屈膝，以同侧四指并拢平贴外膝眼下，小指下缘、胫骨外一横指酸胀处即是。</p>
+
+      <button class="rhythm-bar" type="button" onclick="togglePress(this, '足三里')">
+        <span class="rhythm-dot">按</span>
+        <span class="rhythm-text">
+          <strong>轻点体验「呼气缓按」节奏</strong>
+          <span>每侧柔和点揉 2–3 分钟，酸胀为度</span>
+        </span>
+      </button>
+    </article>
+
+    <!-- Plate 2: 拇指护眼三奇穴 -->
+    <article class="plate">
+      <div class="plate-head">
+        <div>
+          <h2 class="plate-title" id="thumbTitle">大骨空 <small id="thumbCode" style="font-size:12px;color:var(--celadon);font-family:monospace">EX-UE5</small></h2>
+          <div class="plate-sub" id="thumbSub">
+            <span class="badge badge-gb" id="thumbBadge">国标奇穴 · GB/T 40997-2021</span>
+          </div>
+        </div>
+        <div class="vert-stamp" id="thumbStamp">明目</div>
+      </div>
+
+      <div class="thumb-tabs" role="tablist">
+        <button class="thumb-tab active" type="button" onclick="selectThumb('dgk', this)">大骨空 (国标)</button>
+        <button class="thumb-tab" type="button" onclick="selectThumb('my', this)">明眼 (古籍)</button>
+        <button class="thumb-tab" type="button" onclick="selectThumb('fy', this)">凤眼 (古籍)</button>
+      </div>
+
+      <div class="art-frame">
+        <svg viewBox="0 0 320 200" role="img" aria-label="拇指大骨空、明眼、凤眼局部特写与手势图">
+          <defs>
+            <linearGradient id="thumbSkin1" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#e3cfb0"/>
+              <stop offset="45%" stop-color="#f6ebd8"/>
+              <stop offset="100%" stop-color="#dfc8a5"/>
+            </linearGradient>
+            <linearGradient id="nailGrad1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#fcf7ee"/>
+              <stop offset="100%" stop-color="#ebd9c0"/>
+            </linearGradient>
+          </defs>
+          <path d="M 14 14 H 306 V 186 H 14 Z" fill="none" stroke="rgba(156,102,33,0.22)" stroke-width="1"/>
+          <!-- 大拇指背面特写 -->
+          <path d="M 122 184 L 122 108 C 122 68 130 34 156 30 C 182 34 190 68 190 108 L 194 184 Z"
+                fill="url(#thumbSkin1)" stroke="#5b4938" stroke-width="1.6"/>
+          <!-- 指甲与月牙 -->
+          <path d="M 135 58 C 136 39 144 35 156 35 C 168 35 176 39 177 58 C 176 68 168 72 156 72 C 144 72 136 68 135 58 Z"
+                fill="url(#nailGrad1)" stroke="#78604a" stroke-width="1.2"/>
+          <path d="M 142 66 Q 156 59 170 66" fill="none" stroke="#fffaf0" stroke-width="1.8" opacity="0.8"/>
+          <!-- 指间关节横纹（关键体表标志） -->
+          <path d="M 126 112 Q 156 107 186 112" fill="none" stroke="#6c5540" stroke-width="1.4"/>
+          <path d="M 130 118 Q 156 114 182 118" fill="none" stroke="#8c745d" stroke-width="1" opacity="0.7"/>
+          <text x="156" y="135" text-anchor="middle" font-size="10" fill="#7d6f5f" font-family="var(--serif)">拇指指间关节横纹</text>
+
+          <!-- 右侧对侧手拇指+食指自然捏揉参考手势 -->
+          <g transform="translate(234, 118)">
+            <!-- 手掌虎口连贯轮廓 -->
+            <path d="M 26 -24 C 44 -20 56 -8 58 14 L 58 46 L 14 46 C 10 34 10 22 14 14 Z"
+                  fill="url(#handGrad1)" stroke="#6b442b" stroke-width="1.35"/>
+            <!-- 弯曲食指托于下方 -->
+            <path d="M 18 14 L -24 16 C -33 16 -35 24 -25 26 L 20 28 Z"
+                  fill="url(#handGrad1)" stroke="#6b442b" stroke-width="1.3"/>
+            <!-- 拇指指腹轻抵关节 -->
+            <path d="M -32 -10 C -14 -17 12 -18 32 -12 C 42 -8 42 4 30 8 C 12 12 -14 8 -32 2 C -41 -1 -41 -7 -32 -10 Z"
+                  fill="url(#handGrad1)" stroke="#6b442b" stroke-width="1.4"/>
+            <path d="M -27 -5 Q -20 -2 -27 1 M -2 -12 V 6" fill="none" stroke="#8c5c3d" stroke-width="0.9" opacity="0.65"/>
+          </g>
+          <text x="244" y="176" text-anchor="middle" font-size="10" fill="#6b442b" font-family="var(--serif)">对侧拇食指轻捏揉</text>
+
+          <!-- 三穴坐标点（点击切换高亮） -->
+          <!-- 明眼（桡侧端） -->
+          <g style="cursor:pointer" onclick="selectThumb('my', document.querySelectorAll('.thumb-tab')[1])">
+            <circle id="ring-my" cx="126" cy="113" r="11" fill="rgba(156,102,33,0.16)" stroke="#9c6621" stroke-width="1.2" opacity="0"/>
+            <circle cx="126" cy="113" r="4.4" fill="#9c6621" stroke="#fbf7ee" stroke-width="1.5"/>
+            <text x="114" y="116" text-anchor="end" font-size="11" font-weight="700" fill="#9c6621" font-family="var(--serif)">明眼</text>
+          </g>
+          <!-- 大骨空（中点 · 国标） -->
+          <g style="cursor:pointer" onclick="selectThumb('dgk', document.querySelectorAll('.thumb-tab')[0])">
+            <circle id="ring-dgk" cx="156" cy="111" r="12" fill="rgba(166,44,34,0.16)" stroke="#a62c22" stroke-width="1.3" class="pulse"/>
+            <circle cx="156" cy="111" r="5.2" fill="#a62c22" stroke="#fbf7ee" stroke-width="1.7"/>
+            <text x="156" y="95" text-anchor="middle" font-size="11.5" font-weight="800" fill="#a62c22" font-family="var(--serif)">大骨空</text>
+          </g>
+          <!-- 凤眼（尺侧端） -->
+          <g style="cursor:pointer" onclick="selectThumb('fy', document.querySelectorAll('.thumb-tab')[2])">
+            <circle id="ring-fy" cx="186" cy="113" r="11" fill="rgba(156,102,33,0.16)" stroke="#9c6621" stroke-width="1.2" opacity="0"/>
+            <circle cx="186" cy="113" r="4.4" fill="#9c6621" stroke="#fbf7ee" stroke-width="1.5"/>
+            <text x="198" y="96" font-size="11" font-weight="700" fill="#9c6621" font-family="var(--serif)">凤眼</text>
+          </g>
+        </svg>
+      </div>
+
+      <p class="caption" id="thumbDesc">拇指背面指间关节横纹正中点（国标 EX-UE5）。常与两侧明眼、凤眼配合轻揉缓解视疲劳。</p>
+    </article>
+  </div>
+</div>
+
+<script>
+const THUMB_INFO = {
+  dgk: {
+    title: '大骨空', code: 'EX-UE5', badge: '国标奇穴 · GB/T 40997-2021', badgeCls: 'badge badge-gb', stamp: '国标',
+    desc: '拇指背面指间关节横纹正中点（国标 EX-UE5）。常与两侧明眼、凤眼配合轻揉缓解视疲劳。'
+  },
+  my: {
+    title: '明眼', code: '古籍奇穴', badge: '古籍传统奇穴 · 非国标编码', badgeCls: 'badge badge-trad', stamp: '古籍',
+    desc: '位于大拇指指间关节横纹赤白肉际一侧（不同古籍对明眼/凤眼左右侧记载略有差异，日常双侧轻揉皆可兼顾）。'
+  },
+  fy: {
+    title: '凤眼', code: '古籍奇穴', badge: '古籍传统奇穴 · 非国标编码', badgeCls: 'badge badge-trad', stamp: '古籍',
+    desc: '与明眼相对位于拇指指间关节横纹另一侧赤白肉际，常与大骨空联动轻按，用于日常舒缓眼干视疲劳。'
+  }
+};
+function selectThumb(key, btn) {
+  const info = THUMB_INFO[key];
+  document.getElementById('thumbTitle').innerHTML = info.title + ' <small style="font-size:12px;color:var(--celadon);font-family:monospace">' + info.code + '</small>';
+  const b = document.getElementById('thumbBadge');
+  b.textContent = info.badge;
+  b.className = info.badgeCls;
+  document.getElementById('thumbStamp').textContent = info.stamp;
+  document.getElementById('thumbDesc').textContent = info.desc;
+  document.querySelectorAll('.thumb-tab').forEach(t => t.classList.remove('active'));
+  if (btn) btn.classList.add('active');
+  ['dgk', 'my', 'fy'].forEach(k => {
+    const r = document.getElementById('ring-' + k);
+    r.style.opacity = k === key ? '1' : '0';
+    if (k === key) r.classList.add('pulse'); else r.classList.remove('pulse');
+  });
+}
+function togglePress(el, name) {
+  el.classList.toggle('pressing');
+  const active = el.classList.contains('pressing');
+  el.querySelector('.rhythm-dot').textContent = active ? '呼' : '按';
+  el.querySelector('strong').textContent = active ? '呼气 · 缓沉按压「' + name + '」3 秒' : '轻点体验「呼气缓按」节奏';
+}
+</script>
+</body>
+</html>
