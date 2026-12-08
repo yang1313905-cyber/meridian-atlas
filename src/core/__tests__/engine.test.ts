@@ -9,7 +9,7 @@ import {
   getRhythmPadPolicy,
 } from '../engine';
 import { BODY_SILHOUETTE_PATH, BODY_VIEWBOX, mirrorX } from '../../anatomy/bodyGeometry';
-import { ACUPOINT_LOCAL_DIAGRAMS } from '../../components/AcupointLocalDiagram';
+import { ACUPOINT_LOCAL_DIAGRAMS, SCENE_IMAGE_MAP } from '../../components/AcupointLocalDiagram';
 import panelSource from '../../components/AcupointDetailPanel.tsx?raw';
 
 describe('Dual-Verified 71-Acupoint TCM Knowledge Base Integrity', () => {
@@ -280,24 +280,30 @@ describe('Dual-Verified 71-Acupoint TCM Knowledge Base Integrity', () => {
     expect(eye.secondaryPointCodes).toContain('TRAD-FENGYAN');
   });
 
-  it('maps all 71 verified acupoints 1:1 to a local Gongbi close-up diagram inside 400x300 viewBox', () => {
+  it('maps all 71 verified acupoints 1:1 to a real Song Gongbi close-up plate inside 400x300 viewBox', () => {
     const acupoints = defaultAtlasEngine.getAcupoints();
     for (const pt of acupoints) {
       const spec = ACUPOINT_LOCAL_DIAGRAMS[pt.code];
       expect(spec, `Missing local Gongbi diagram for ${pt.code}`).toBeDefined();
+      expect(
+        SCENE_IMAGE_MAP[spec.scene]?.src,
+        `Scene ${spec.scene} for ${pt.code} must use a real Gongbi plate (no vector fallback)`,
+      ).toBeTruthy();
       expect(spec.target.x).toBeGreaterThanOrEqual(40);
       expect(spec.target.x).toBeLessThanOrEqual(360);
       expect(spec.target.y).toBeGreaterThanOrEqual(20);
       expect(spec.target.y).toBeLessThanOrEqual(290);
       expect(spec.measureLabel.trim().length).toBeGreaterThan(4);
     }
+    expect(Object.keys(SCENE_IMAGE_MAP)).toHaveLength(15);
     expect(ACUPOINT_LOCAL_DIAGRAMS['EX-HN1'].clusterOffsets).toHaveLength(4);
-    // SP6 uses ankle_foot plate with medial malleolus landmark; KI3 sits inside the ankle silhouette
-    expect(ACUPOINT_LOCAL_DIAGRAMS['SP6'].scene).toBe('ankle_foot');
+    // Dedicated foot & ankle anatomical plates (zero generic placeholder)
+    expect(ACUPOINT_LOCAL_DIAGRAMS['SP6'].scene).toBe('ankle_medial');
     expect(ACUPOINT_LOCAL_DIAGRAMS['SP6'].guidePoint?.label).toBe('内踝尖');
-    expect(ACUPOINT_LOCAL_DIAGRAMS['KI3'].scene).toBe('ankle_foot');
-    expect(ACUPOINT_LOCAL_DIAGRAMS['KI3'].target.x).toBeGreaterThanOrEqual(164);
-    expect(ACUPOINT_LOCAL_DIAGRAMS['KI3'].target.x).toBeLessThanOrEqual(232);
+    expect(ACUPOINT_LOCAL_DIAGRAMS['KI3'].scene).toBe('ankle_medial');
+    expect(ACUPOINT_LOCAL_DIAGRAMS['LR3'].scene).toBe('foot_dorsum');
+    expect(ACUPOINT_LOCAL_DIAGRAMS['KI1'].scene).toBe('foot_sole');
+    expect(ACUPOINT_LOCAL_DIAGRAMS['BL60'].scene).toBe('ankle_lateral');
   });
 
   it('publishes authoritative standards catalog and mirrors coordinates across centerline x=180', () => {

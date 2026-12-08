@@ -1,8 +1,8 @@
 /**
  * Song-Dynasty Gongbi Local Close-up Acupoint Diagrams with Precision Interactive SVG Overlays.
  *
- * Uses 7 bespoke Gongbi watercolor human-hand illustrations (400x300 canonical overlay space)
- * + 5 harmonized ink-and-watercolor anatomical vector plates covering all 71 verified acupoints.
+ * Uses 15 bespoke Song-Dynasty Gongbi watercolor human-hand illustrations (400x300 canonical overlay space)
+ * covering 100% of all 71 verified acupoints with zero vector placeholders.
  * Supports:
  * - Toggleable bone-measure guide lines (骨度标尺)
  * - Ink-ripple click feedback & keyboard focusability
@@ -17,6 +17,14 @@ import neckBackImg from '../assets/gongbi/neck-back.jpg';
 import backSpineImg from '../assets/gongbi/back-spine.jpg';
 import chestAbdomenImg from '../assets/gongbi/chest-abdomen.jpg';
 import elbowArmImg from '../assets/gongbi/elbow-arm.jpg';
+import wristFrontImg from '../assets/gongbi/wrist-front.jpg';
+import handBackImg from '../assets/gongbi/hand-back.jpg';
+import handPalmImg from '../assets/gongbi/hand-palm.jpg';
+import legBackImg from '../assets/gongbi/leg-back.jpg';
+import ankleMedialImg from '../assets/gongbi/ankle-medial.jpg';
+import footDorsumImg from '../assets/gongbi/foot-dorsum.jpg';
+import footSoleImg from '../assets/gongbi/foot-sole.jpg';
+import ankleLateralImg from '../assets/gongbi/ankle-lateral.jpg';
 import type { AcupointRecord } from '../core/types';
 
 export type LocalDiagramScene =
@@ -31,9 +39,12 @@ export type LocalDiagramScene =
   | 'hand_back'
   | 'hand_palm'
   | 'leg_back'
-  | 'ankle_foot';
+  | 'ankle_medial'
+  | 'foot_dorsum'
+  | 'foot_sole'
+  | 'ankle_lateral';
 
-const SCENE_IMAGE_MAP: Partial<Record<LocalDiagramScene, { src: string; alt: string }>> = {
+export const SCENE_IMAGE_MAP: Record<LocalDiagramScene, { src: string; alt: string }> = {
   leg_front: { src: legFrontImg, alt: '宋代工笔淡彩屈膝四横指比量取穴图' },
   thumb_detail: { src: thumbDetailImg, alt: '宋代工笔淡彩拇指掌指与指间关节轻揉取穴图' },
   head_face: { src: headFaceImg, alt: '宋代工笔淡彩头面五官取穴手势图' },
@@ -41,6 +52,14 @@ const SCENE_IMAGE_MAP: Partial<Record<LocalDiagramScene, { src: string; alt: str
   back_spine: { src: backSpineImg, alt: '宋代工笔淡彩肩背脊柱二横指比量图' },
   chest_abdomen: { src: chestAbdomenImg, alt: '宋代工笔淡彩胸腹四横指比量图' },
   elbow_arm: { src: elbowArmImg, alt: '宋代工笔淡彩屈肘按揉取穴图' },
+  wrist_front: { src: wristFrontImg, alt: '宋代工笔淡彩前臂腕前与三横指比量取穴图' },
+  hand_back: { src: handBackImg, alt: '宋代工笔淡彩手背虎口指缝与腕背取穴图' },
+  hand_palm: { src: handPalmImg, alt: '宋代工笔淡彩掌心鱼际与十指尖取穴图' },
+  leg_back: { src: legBackImg, alt: '宋代工笔淡彩腘窝与小腿腓肠肌人字纹取穴图' },
+  ankle_medial: { src: ankleMedialImg, alt: '宋代工笔淡彩小腿内侧内踝尖与足内弓取穴图' },
+  foot_dorsum: { src: footDorsumImg, alt: '宋代工笔淡彩足背跖骨间隙与五趾蹼缘取穴图' },
+  foot_sole: { src: footSoleImg, alt: '宋代工笔淡彩足底前三分之一涌泉凹陷取穴图' },
+  ankle_lateral: { src: ankleLateralImg, alt: '宋代工笔淡彩外踝尖与跟腱凹陷取穴图' },
 };
 
 export interface LocalDiagramSpec {
@@ -128,11 +147,11 @@ export const ACUPOINT_LOCAL_DIAGRAMS: Record<string, LocalDiagramSpec> = {
     refTag: '外踝上 8 寸',
   },
   SP6: {
-    scene: 'ankle_foot',
-    target: { x: 224, y: 54 },
-    captionPos: { x: 304, y: 58, anchor: 'start' },
-    guidePoint: { x: 230, y: 126, label: '内踝尖', lx: 304, ly: 132 },
-    caliper: { x: 248, y1: 54, y2: 126, label: '三寸（四横指）' },
+    scene: 'ankle_medial',
+    target: { x: 156, y: 98 },
+    captionPos: { x: 256, y: 84, anchor: 'start' },
+    guidePoint: { x: 156, y: 186, label: '内踝尖', lx: 84, ly: 190 },
+    caliper: { x: 96, y1: 98, y2: 186, label: '三寸（四横指）' },
     measureLabel: '内踝尖直上四横指（3 寸），紧贴胫骨内侧缘后际（孕妇禁按）',
     refTag: '内踝上四横指 · 3 寸',
   },
@@ -431,335 +450,226 @@ export const ACUPOINT_LOCAL_DIAGRAMS: Record<string, LocalDiagramSpec> = {
     refTag: '曲池下三横指',
   },
 
-  // === 8. wrist_front (Gongbi Vector Plate) ===
+  // === 8. wrist_front (wrist-front.jpg) ===
   PC6: {
     scene: 'wrist_front',
-    target: { x: 196, y: 150 },
-    captionPos: { x: 96, y: 150, anchor: 'end' },
-    guidePoint: { x: 196, y: 214, label: '腕横纹', lx: 102, ly: 218 },
-    caliper: { x: 298, y1: 150, y2: 214, label: '三横指' },
+    target: { x: 200, y: 134 },
+    captionPos: { x: 108, y: 136, anchor: 'end' },
+    guidePoint: { x: 200, y: 182, label: '腕横纹', lx: 108, ly: 186 },
+    caliper: { x: 138, y1: 134, y2: 182, label: '三横指' },
     measureLabel: '前臂掌侧，腕掌远端横纹直上 2 寸（三横指），两肌腱之间',
     refTag: '腕上三横指 · 2 寸',
   },
   LU7: {
     scene: 'wrist_front',
-    target: { x: 158, y: 168 },
-    captionPos: { x: 86, y: 170, anchor: 'end' },
-    guidePoint: { x: 158, y: 214, label: '腕横纹', lx: 88, ly: 218 },
+    target: { x: 170, y: 150 },
+    captionPos: { x: 96, y: 152, anchor: 'end' },
+    guidePoint: { x: 174, y: 182, label: '腕横纹', lx: 96, ly: 188 },
     measureLabel: '两手虎口自然交叉，食指尖所达桡骨茎突上方 1.5 寸凹陷',
     refTag: '虎口交叉食指处',
   },
   LU9: {
     scene: 'wrist_front',
-    target: { x: 158, y: 214 },
-    captionPos: { x: 86, y: 216, anchor: 'end' },
+    target: { x: 176, y: 182 },
+    captionPos: { x: 96, y: 184, anchor: 'end' },
     measureLabel: '腕掌侧横纹桡侧（拇指侧）端，桡动脉搏动旁凹陷（轻柔避重压动脉）',
     refTag: '腕纹拇指侧端',
   },
   HT7: {
     scene: 'wrist_front',
-    target: { x: 234, y: 214 },
-    captionPos: { x: 316, y: 216, anchor: 'start' },
+    target: { x: 222, y: 182 },
+    captionPos: { x: 312, y: 214, anchor: 'start' },
     measureLabel: '腕掌侧远端横纹尺侧（小指侧）端，尺侧腕屈肌腱桡侧缘凹陷',
     refTag: '腕纹小指侧端',
   },
 
-  // === 9. hand_back (Gongbi Vector Plate) ===
+  // === 9. hand_back (hand-back.jpg) ===
   LI4: {
     scene: 'hand_back',
-    target: { x: 160, y: 166 },
-    captionPos: { x: 88, y: 164, anchor: 'end' },
+    target: { x: 166, y: 178 },
+    captionPos: { x: 86, y: 142, anchor: 'end' },
     measureLabel: '手背第 2 掌骨桡侧中点，对侧拇指朝掌骨方向斜按（孕妇禁按）',
     refTag: '第 2 掌骨中点',
   },
   TE5: {
     scene: 'hand_back',
-    target: { x: 196, y: 266 },
-    captionPos: { x: 102, y: 268, anchor: 'end' },
-    guidePoint: { x: 196, y: 222, label: '腕背横纹', lx: 102, ly: 224 },
+    target: { x: 212, y: 282 },
+    captionPos: { x: 112, y: 284, anchor: 'end' },
+    guidePoint: { x: 212, y: 250, label: '腕背横纹', lx: 112, ly: 252 },
     measureLabel: '前臂后区，腕背远端横纹上 2 寸（三横指），尺骨与桡骨间隙中点',
     refTag: '腕背上三横指',
   },
   'EX-UE8': {
     scene: 'hand_back',
-    target: { x: 176, y: 156 },
-    captionPos: { x: 96, y: 134, anchor: 'end' },
+    target: { x: 202, y: 166 },
+    captionPos: { x: 96, y: 132, anchor: 'end' },
     measureLabel: '手背第 2、3 掌骨之间，掌指关节后约 0.5 寸凹陷（俗称落枕穴）',
     refTag: '第 2-3 掌骨间',
   },
   'EX-UE7': {
     scene: 'hand_back',
-    target: { x: 196, y: 184 },
+    target: { x: 222, y: 196 },
     clusterOffsets: [
-      [-18, 0],
-      [18, 0],
+      [-18, -2],
+      [22, 4],
     ],
-    captionPos: { x: 306, y: 184, anchor: 'start' },
+    captionPos: { x: 318, y: 198, anchor: 'start' },
     measureLabel: '手背第 2、3 及第 4、5 掌骨之间，腕背横纹与掌指关节中点（单手 2 穴）',
     refTag: '手背两处压痛点',
   },
   'EX-UE6': {
     scene: 'hand_back',
-    target: { x: 244, y: 102 },
-    captionPos: { x: 312, y: 100, anchor: 'start' },
+    target: { x: 278, y: 126 },
+    captionPos: { x: 328, y: 124, anchor: 'start' },
     measureLabel: '小指背侧，近侧指间关节横纹中点处',
     refTag: '小指背近侧关节',
   },
   'EX-UE9': {
     scene: 'hand_back',
-    target: { x: 196, y: 122 },
+    target: { x: 212, y: 136 },
     clusterOffsets: [
-      [-40, 12],
-      [-16, -6],
-      [10, -4],
-      [34, 6],
+      [-54, 28],
+      [-14, -10],
+      [22, -8],
+      [46, 8],
     ],
-    captionPos: { x: 312, y: 128, anchor: 'start' },
+    captionPos: { x: 326, y: 146, anchor: 'start' },
     measureLabel: '微握拳，手背第 1–5 指间指蹼缘后方赤白肉际处（单手 4 穴）',
     refTag: '手背四指缝间',
   },
   SI3: {
     scene: 'hand_back',
-    target: { x: 246, y: 154 },
-    captionPos: { x: 314, y: 154, anchor: 'start' },
+    target: { x: 274, y: 168 },
+    captionPos: { x: 326, y: 170, anchor: 'start' },
     measureLabel: '微握拳，手内侧第 5 掌指关节尺侧近端远端掌横纹头赤白肉际凹陷',
     refTag: '握拳掌纹尽头',
   },
 
-  // === 10. hand_palm (Gongbi Vector Plate) ===
+  // === 10. hand_palm (hand-palm.jpg) ===
   PC8: {
     scene: 'hand_palm',
-    target: { x: 198, y: 168 },
-    captionPos: { x: 104, y: 168, anchor: 'end' },
+    target: { x: 198, y: 162 },
+    captionPos: { x: 96, y: 162, anchor: 'end' },
     measureLabel: '自然握拳屈指，中指指尖轻抵掌心第 2、3 掌骨间处',
     refTag: '握拳中指尖处',
   },
   LU10: {
     scene: 'hand_palm',
-    target: { x: 142, y: 186 },
-    captionPos: { x: 86, y: 192, anchor: 'end' },
+    target: { x: 128, y: 198 },
+    captionPos: { x: 76, y: 204, anchor: 'end' },
     measureLabel: '手外侧，第 1 掌骨桡侧中点赤白肉际处（大鱼际外缘中点）',
     refTag: '大鱼际边中点',
   },
   'EX-UE11': {
     scene: 'hand_palm',
-    target: { x: 198, y: 46 },
+    target: { x: 200, y: 26 },
     clusterOffsets: [
-      [-64, 58],
-      [-28, 8],
-      [0, -4],
-      [26, 6],
-      [48, 28],
+      [-100, 98],
+      [-40, 16],
+      [0, 0],
+      [33, 16],
+      [62, 56],
     ],
-    captionPos: { x: 312, y: 54, anchor: 'start' },
+    captionPos: { x: 318, y: 48, anchor: 'start' },
     measureLabel: '十指尖端距指甲游离缘 0.1 寸（居家仅轻捏，严禁放血或延误 120）',
     refTag: '十指尖端 0.1 寸',
   },
 
-  // === 11. leg_back (Gongbi Vector Plate) ===
+  // === 11. leg_back (leg-back.jpg) ===
   BL40: {
     scene: 'leg_back',
-    target: { x: 196, y: 102 },
-    captionPos: { x: 102, y: 104, anchor: 'end' },
+    target: { x: 198, y: 102 },
+    captionPos: { x: 106, y: 104, anchor: 'end' },
     measureLabel: '微屈膝，膝后区腘窝横纹正中点（邻近腘血管神经宜轻柔）',
     refTag: '腘横纹正中',
   },
   BL57: {
     scene: 'leg_back',
-    target: { x: 196, y: 196 },
-    captionPos: { x: 102, y: 198, anchor: 'end' },
+    target: { x: 199, y: 208 },
+    captionPos: { x: 106, y: 210, anchor: 'end' },
     measureLabel: '微踮脚，小腿后面腓肠肌两肌腹下方呈现「人字纹」顶点凹陷中',
     refTag: '小腿人字纹顶点',
   },
 
-  // === 12. ankle_foot (Gongbi Vector Plate) ===
-  KI1: {
-    scene: 'ankle_foot',
-    target: { x: 198, y: 222 },
-    captionPos: { x: 100, y: 234, anchor: 'end' },
-    measureLabel: '足底前 1/3 与后 2/3 交界，屈足卷趾时足心最凹陷处（足底面）',
-    refTag: '足底前 1/3 凹陷',
-  },
+  // === 12. ankle_medial (ankle-medial.jpg) ===
   KI3: {
-    scene: 'ankle_foot',
-    target: { x: 214, y: 126 },
-    captionPos: { x: 306, y: 116, anchor: 'start' },
-    guidePoint: { x: 230, y: 126, label: '内踝尖', lx: 306, ly: 144 },
+    scene: 'ankle_medial',
+    target: { x: 142, y: 186 },
+    captionPos: { x: 78, y: 162, anchor: 'end' },
+    guidePoint: { x: 156, y: 186, label: '内踝尖', lx: 244, ly: 186 },
     measureLabel: '踝后内侧，内踝尖与跟腱之间连线中点凹陷中',
     refTag: '内踝与跟腱中点',
   },
   KI6: {
-    scene: 'ankle_foot',
-    target: { x: 224, y: 158 },
-    captionPos: { x: 312, y: 164, anchor: 'start' },
-    guidePoint: { x: 230, y: 126, label: '内踝尖', lx: 312, ly: 128 },
+    scene: 'ankle_medial',
+    target: { x: 156, y: 212 },
+    captionPos: { x: 84, y: 218, anchor: 'end' },
+    guidePoint: { x: 156, y: 186, label: '内踝尖', lx: 84, ly: 178 },
     measureLabel: '足内侧，内踝尖正下方 1 寸内踝下缘边际凹陷中',
     refTag: '内踝尖下 1 寸',
   },
-  BL60: {
-    scene: 'ankle_foot',
-    target: { x: 178, y: 126 },
-    captionPos: { x: 96, y: 120, anchor: 'end' },
-    guidePoint: { x: 162, y: 126, label: '外踝尖', lx: 96, ly: 146 },
-    measureLabel: '踝后外侧，外踝尖与跟腱之间凹陷中（孕妇禁按）',
-    refTag: '外踝与跟腱中点',
-  },
   SP4: {
-    scene: 'ankle_foot',
-    target: { x: 228, y: 190 },
-    captionPos: { x: 314, y: 194, anchor: 'start' },
+    scene: 'ankle_medial',
+    target: { x: 226, y: 232 },
+    captionPos: { x: 308, y: 214, anchor: 'start' },
     measureLabel: '足内侧缘，第 1 跖骨底前下方赤白肉际凹陷处',
     refTag: '第 1 跖骨底前下',
   },
+
+  // === 14. foot_sole (foot-sole.jpg) ===
+  KI1: {
+    scene: 'foot_sole',
+    target: { x: 188, y: 122 },
+    captionPos: { x: 102, y: 124, anchor: 'end' },
+    measureLabel: '足底前 1/3 与后 2/3 交界，屈足卷趾时足心最凹陷处（足底面）',
+    refTag: '足底前 1/3 凹陷',
+  },
+  // === 15. ankle_lateral (ankle-lateral.jpg) ===
+  BL60: {
+    scene: 'ankle_lateral',
+    target: { x: 286, y: 186 },
+    captionPos: { x: 328, y: 164, anchor: 'start' },
+    guidePoint: { x: 264, y: 186, label: '外踝尖', lx: 214, ly: 232 },
+    measureLabel: '踝后外侧，外踝尖与跟腱之间凹陷中（孕妇禁按）',
+    refTag: '外踝与跟腱中点',
+  },
+  // === 13. foot_dorsum (foot-dorsum.jpg) ===
   LR3: {
-    scene: 'ankle_foot',
-    target: { x: 204, y: 192 },
-    captionPos: { x: 102, y: 186, anchor: 'end' },
+    scene: 'foot_dorsum',
+    target: { x: 184, y: 174 },
+    captionPos: { x: 102, y: 176, anchor: 'end' },
+    guidePoint: { x: 181, y: 224, label: '1-2 趾缝', lx: 104, ly: 228 },
     measureLabel: '足背第 1、2 跖骨间，沿趾缝向上推至两骨结合部前方凹陷',
     refTag: '1-2 趾缝推至骨尽',
   },
   LR2: {
-    scene: 'ankle_foot',
-    target: { x: 204, y: 242 },
-    captionPos: { x: 312, y: 244, anchor: 'start' },
+    scene: 'foot_dorsum',
+    target: { x: 181, y: 224 },
+    captionPos: { x: 104, y: 226, anchor: 'end' },
     measureLabel: '足背第 1、2 趾间，趾蹼缘后方赤白肉际处',
     refTag: '1-2 趾蹼缘后方',
   },
   ST44: {
-    scene: 'ankle_foot',
-    target: { x: 178, y: 242 },
-    captionPos: { x: 98, y: 246, anchor: 'end' },
+    scene: 'foot_dorsum',
+    target: { x: 204, y: 222 },
+    captionPos: { x: 104, y: 244, anchor: 'end' },
     measureLabel: '足背第 2、3 趾间，趾蹼缘后方赤白肉际凹陷中',
     refTag: '2-3 趾蹼缘后方',
   },
   'EX-LE10': {
-    scene: 'ankle_foot',
-    target: { x: 200, y: 236 },
+    scene: 'foot_dorsum',
+    target: { x: 204, y: 222 },
     clusterOffsets: [
-      [18, 2],
-      [4, 4],
-      [-10, 4],
-      [-24, 2],
+      [-23, 2],
+      [0, 0],
+      [20, -8],
+      [37, -18],
     ],
-    captionPos: { x: 314, y: 238, anchor: 'start' },
+    captionPos: { x: 102, y: 234, anchor: 'end' },
     measureLabel: '足背五趾间趾蹼缘后方赤白肉际处（单足 4 穴，合称八风）',
     refTag: '足背四趾缝间',
   },
 };
-
-function VectorGongbiBackdrop({ scene }: { scene: LocalDiagramScene }) {
-  switch (scene) {
-    case 'wrist_front':
-      return (
-        <g>
-          <defs>
-            <linearGradient id="gvSkinW" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stopColor="#e6d3b7" />
-              <stop offset="50%" stopColor="#f6ecda" />
-              <stop offset="100%" stopColor="#e2cca9" />
-            </linearGradient>
-            <linearGradient id="gvHandW" x1="0" y1="0" x2="1" y2="1">
-              <stop offset="0%" stopColor="#faefe0" />
-              <stop offset="100%" stopColor="#e5cfa9" />
-            </linearGradient>
-          </defs>
-          <path
-            d="M 152 24 C 154 96 156 160 156 214 L 146 286 L 248 286 L 236 214 C 236 160 238 96 242 24 Z"
-            fill="url(#gvSkinW)"
-            stroke="#5a4938"
-            strokeWidth="1.4"
-          />
-          <path d="M 156 214 Q 196 220 236 214" fill="none" stroke="#6d5844" strokeWidth="1.35" />
-          <path d="M 188 64 L 190 214 M 204 64 L 202 214" fill="none" stroke="#85705a" strokeWidth="0.95" opacity="0.6" />
-          {/* Natural tapered 3-finger hand laying horizontally above wrist crease */}
-          <g transform="translate(202, 182)">
-            <path
-              d="M 42 -26 C 62 -36 86 -36 116 -24 L 166 -12 L 166 42 L 106 38 C 74 36 52 34 40 28 Z"
-              fill="url(#gvHandW)"
-              stroke="#684a34"
-              strokeWidth="1.3"
-            />
-            <path d="M 44 -24 L -16 -22 C -28 -22 -30 -16 -28 -12 C -26 -8 -20 -8 -12 -8 L 44 -8 Z" fill="url(#gvHandW)" stroke="#684a34" strokeWidth="1.25" />
-            <path d="M 44 -7 L -22 -5 C -33 -5 -35 1 -33 5 C -31 9 -24 9 -14 9 L 44 9 Z" fill="url(#gvHandW)" stroke="#684a34" strokeWidth="1.25" />
-            <path d="M 44 10 L -14 12 C -24 12 -26 17 -24 21 C -22 25 -15 25 -8 25 L 44 25 Z" fill="url(#gvHandW)" stroke="#684a34" strokeWidth="1.25" />
-          </g>
-        </g>
-      );
-    case 'hand_back':
-    case 'hand_palm':
-      return (
-        <g>
-          <defs>
-            <linearGradient id="gvHandH" x1="0" y1="0" x2="1" y2="0.4">
-              <stop offset="0%" stopColor="#e5d1b4" />
-              <stop offset="48%" stopColor="#f6ecda" />
-              <stop offset="100%" stopColor="#e0c9a8" />
-            </linearGradient>
-          </defs>
-          <path
-            d="M 158 292 L 154 222 C 134 210 116 184 120 160 C 124 140 138 144 150 162 L 156 154 L 158 72 C 159 54 174 54 175 72 L 178 134 L 186 50 C 188 34 203 34 204 50 L 206 132 L 216 58 C 218 44 233 46 232 62 L 228 138 L 242 88 C 245 76 258 80 256 94 L 246 172 C 244 202 238 220 236 226 L 234 292 Z"
-            fill="url(#gvHandH)"
-            stroke="#5a4938"
-            strokeWidth="1.4"
-          />
-          {scene === 'hand_back' ? (
-            <>
-              <path d="M 168 136 L 172 214 M 196 134 L 196 214 M 220 140 L 216 214" fill="none" stroke="#85705a" strokeWidth="0.9" opacity="0.55" />
-              <path d="M 156 222 Q 196 226 236 222" fill="none" stroke="#6d5844" strokeWidth="1.2" />
-            </>
-          ) : (
-            <>
-              <path d="M 156 168 Q 196 158 242 152 M 156 182 Q 190 198 184 222" fill="none" stroke="#7c6650" strokeWidth="1.1" opacity="0.65" />
-            </>
-          )}
-        </g>
-      );
-    case 'leg_back':
-      return (
-        <g>
-          <defs>
-            <linearGradient id="gvCalf" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stopColor="#e3ceb1" />
-              <stop offset="50%" stopColor="#f5ebd7" />
-              <stop offset="100%" stopColor="#dfcaa9" />
-            </linearGradient>
-          </defs>
-          <path
-            d="M 148 22 L 244 22 L 242 104 C 254 146 246 196 224 236 L 218 286 L 174 286 L 168 236 C 146 196 138 146 150 104 Z"
-            fill="url(#gvCalf)"
-            stroke="#5a4938"
-            strokeWidth="1.4"
-          />
-          <path d="M 152 102 Q 196 110 240 102" fill="none" stroke="#6d5844" strokeWidth="1.35" />
-          <path d="M 164 152 Q 186 186 196 196 Q 206 186 228 152 M 196 196 L 196 280" fill="none" stroke="#7f6a54" strokeWidth="1.15" opacity="0.65" />
-        </g>
-      );
-    case 'ankle_foot':
-      return (
-        <g>
-          <defs>
-            <linearGradient id="gvFoot" x1="0" y1="0" x2="1" y2="0.2">
-              <stop offset="0%" stopColor="#e3ceb1" />
-              <stop offset="50%" stopColor="#f5ebd7" />
-              <stop offset="100%" stopColor="#dfc8a7" />
-            </linearGradient>
-          </defs>
-          <path
-            d="M 164 24 L 228 24 L 234 128 C 244 166 248 212 242 250 C 236 276 156 276 150 250 C 144 212 148 166 158 128 Z"
-            fill="url(#gvFoot)"
-            stroke="#5a4938"
-            strokeWidth="1.4"
-          />
-          <ellipse cx={162} cy={126} rx={10} ry={12} fill="rgba(255,250,240,0.5)" stroke="#7c6752" strokeWidth="1.1" />
-          <ellipse cx={230} cy={126} rx={10} ry={12} fill="rgba(255,250,240,0.5)" stroke="#7c6752" strokeWidth="1.1" />
-          <path d="M 196 34 L 196 144" fill="none" stroke="#85705a" strokeWidth="1" strokeDasharray="3 3" opacity="0.6" />
-          <path d="M 168 236 L 166 266 M 186 238 L 186 268 M 204 238 L 204 268 M 222 234 L 224 264" fill="none" stroke="#6d5844" strokeWidth="1.15" opacity="0.7" />
-        </g>
-      );
-    default:
-      return null;
-  }
-}
 
 interface AcupointLocalDiagramProps {
   acupoint: AcupointRecord;
@@ -811,7 +721,7 @@ export function AcupointLocalDiagram({
     <figure className="gongbi-plate-wrap" aria-label={`${acupoint.nameZh}局部工笔取穴图`}>
       <div className="gongbi-plate-bar">
         <div className="gongbi-plate-meta">
-          <span className="gongbi-tag-seal">{imgInfo ? '工笔手势图' : '局部取穴图'}</span>
+          <span className="gongbi-tag-seal">工笔手势图</span>
           <span className="gongbi-ref-text">{spec.refTag}</span>
         </div>
 
@@ -827,14 +737,12 @@ export function AcupointLocalDiagram({
       </div>
 
       <div className={`gongbi-art-frame ${showGuides ? '' : 'hide-guides'}`}>
-        {imgInfo && (
-          <img
-            src={imgInfo.src}
-            alt={imgInfo.alt}
-            className="gongbi-art-img"
-            draggable={false}
-          />
-        )}
+        <img
+          src={imgInfo.src}
+          alt={imgInfo.alt}
+          className="gongbi-art-img"
+          draggable={false}
+        />
 
         <svg
           viewBox="0 0 400 300"
@@ -842,8 +750,7 @@ export function AcupointLocalDiagram({
           role="group"
           aria-label={`${acupoint.nameZh}（${acupoint.code}）定位标注层`}
         >
-          {!imgInfo && <VectorGongbiBackdrop scene={spec.scene} />}
-          {imgInfo && spec.scene === 'chest_abdomen' && (
+          {spec.scene === 'chest_abdomen' && (
             <g pointerEvents="none">
               <defs>
                 <linearGradient id="abdomenBottomFade" x1="0" y1="0" x2="0" y2="1">
